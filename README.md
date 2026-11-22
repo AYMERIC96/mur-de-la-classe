@@ -1,5 +1,5 @@
 # mur-de-la-classe
-Apprentisage Pour le Niv 4 à ENSPD 
+Apprentissage Pour le Niv 4 à ENSPD 
 # 🇨🇲 Villes du Cameroun
 
 Une page web interactive qui permet de découvrir une sélection de villes
@@ -34,7 +34,7 @@ Aucun framework ni installation de dépendance n'est nécessaire.
 ## Structure du projet
 
 ``` text
-villes-du-cameroun/
+mur-de-la-classe/
 ├── index.html
 ├── style.css
 ├── script.js
@@ -46,7 +46,7 @@ villes-du-cameroun/
 ### 1. Cloner le dépôt
 
 ``` bash
-git clone https://github.com/VOTRE-NOM-UTILISATEUR/VOTRE-DEPOT.git
+git clone https://github.com/Marco657-p/mur-de-la-classe.git
 ```
 
 Remplacez l'adresse ci-dessus par l'URL réelle de votre dépôt GitHub.
@@ -56,7 +56,7 @@ Remplacez l'adresse ci-dessus par l'URL réelle de votre dépôt GitHub.
 Accédez au dossier téléchargé :
 
 ``` bash
-cd VOTRE-DEPOT
+cd mur-de-la-classe
 ```
 
 ### 3. Lancer le site
@@ -135,10 +135,3 @@ la réutilisation et la modification du code.
 ------------------------------------------------------------------------
 
 Développé avec ❤️ pour mettre en valeur les villes du Cameroun. 🇨🇲
-
-
-
-
-J'ai supprimer le fichier style.css 
-
-NKOT LIBOUGA MICSON GIREL
