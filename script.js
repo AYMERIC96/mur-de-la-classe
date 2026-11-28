@@ -5,6 +5,7 @@ const cities = [
   { name: "Bangangté", region: "Ouest" },
   { name: "Foumban", region: "Ouest" },
   { name: "Douala", region: "Littoral" },
+  { name: "MacArthur", region: "Littoral" },
   { name: "Edéa", region: "Littoral" },
   { name: "Nkongsamba", region: "Littoral" },
   { name: "Manjo", region: "Littoral" },

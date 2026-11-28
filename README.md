@@ -142,3 +142,6 @@ Développé avec ❤️ pour mettre en valeur les villes du Cameroun. 🇨🇲
 J'ai supprimer le fichier style.css 
 
 NKOT LIBOUGA MICSON GIREL
+
+
+Nom et matricule:BEL EDAMBO MAC ARTHUR 23G00040
