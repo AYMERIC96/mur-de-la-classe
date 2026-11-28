@@ -139,6 +139,6 @@ Développé avec ❤️ pour mettre en valeur les villes du Cameroun. 🇨🇲
 
 
 
-J'ai supprimer le fichier style.css 
+J'ai modifier les fichiers script.js, index.html, readme.md
 
-NKOT LIBOUGA MICSON GIREL
+NJATSA YEMELI YVANNA NESMINE
