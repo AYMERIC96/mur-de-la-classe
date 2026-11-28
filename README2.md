@@ -191,6 +191,7 @@ git push origin main
 | `embedded git repository` | Clone dans un dossier déjà géré par Git | Cloner dans un autre dossier |
 
 ---
+j'ai reussi enfin!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
 ## Bon à savoir
 
