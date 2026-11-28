@@ -112,3 +112,14 @@ resetButton.addEventListener("click", () => {
 });
 
 renderCities();
+
+const classMembers = [
+  { firstName: "Eliseo", introduction: "Bonjour, je m'appelle Eliseo Canisius." }
+];
+
+const classWall = document.getElementById("classMembers");
+classMembers.forEach(({ firstName, introduction }) => {
+  const item = document.createElement("li");
+  item.textContent = `${firstName} : ${introduction}`;
+  classWall.appendChild(item);
+});
