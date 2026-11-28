@@ -139,6 +139,5 @@ Développé avec ❤️ pour mettre en valeur les villes du Cameroun. 🇨🇲
 
 
 
-J'ai supprimer le fichier style.css 
+modifié par CHRISTIAN LOIC NTETA 
 
-NKOT LIBOUGA MICSON GIREL
