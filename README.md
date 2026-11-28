@@ -1,7 +1,7 @@
 # mur-de-la-classe
 Apprentisage Pour le Niv 4 à ENSPD 
 # 🇨🇲 Villes du Cameroun
-
+decouvrir
 Une page web interactive qui permet de découvrir une sélection de villes
 et localités du Cameroun, organisées par région.
 
@@ -11,7 +11,7 @@ Le projet propose une interface simple, moderne et responsive pour
 parcourir les villes camerounaises. Les utilisateurs peuvent rechercher
 une ville par son nom ou filtrer les résultats selon l'une des dix
 régions du pays.
-
+---------------------
 ## Fonctionnalités
 
 -   Affichage d'une sélection de villes et localités du Cameroun.

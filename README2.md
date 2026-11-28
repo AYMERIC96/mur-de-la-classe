@@ -6,7 +6,7 @@ Objectif : récupérer le projet du prof sur ton ordinateur, puis l'envoyer dans
 > Le projet du prof : `https://github.com/AYMERIC96/mur-de-la-classe`
 
 ---
-
+-----------------
 ## Avant de commencer
 
 Il te faut :

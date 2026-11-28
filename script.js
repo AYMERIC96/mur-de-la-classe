@@ -1,12 +1,11 @@
 const cities = [
   { name: "Bafoussam", region: "Ouest" },
+  { name: "Bafang", region: "Ouest" },
   { name: "Dschang", region: "Ouest" },
   { name: "Mbouda", region: "Ouest" },
   { name: "Bangangté", region: "Ouest" },
   { name: "Foumban", region: "Ouest" },
   { name: "Douala", region: "Littoral" },
-  { name: "Edéa", region: "Littoral" },
-  { name: "Nkongsamba", region: "Littoral" },
   { name: "Manjo", region: "Littoral" },
   { name: "Yaoundé", region: "Centre" },
   { name: "Mbalmayo", region: "Centre" },
