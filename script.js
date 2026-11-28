@@ -42,6 +42,7 @@ const cities = [
   { name: "Kumba", region: "Sud-Ouest" },
   { name: "Mamfe", region: "Sud-Ouest" },
   { name: "Tiko", region: "Sud-Ouest" }
+  {name: "Soa", region: "Centre"}
 ];
 
 const grid = document.getElementById("cityGrid");

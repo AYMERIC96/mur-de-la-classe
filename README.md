@@ -142,3 +142,5 @@ Développé avec ❤️ pour mettre en valeur les villes du Cameroun. 🇨🇲
 J'ai supprimer le fichier style.css 
 
 NKOT LIBOUGA MICSON GIREL
+##mofication
+je suis ndzodo noa martin et je dois gagner ce pari
