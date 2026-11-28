@@ -142,3 +142,5 @@ Développé avec ❤️ pour mettre en valeur les villes du Cameroun. 🇨🇲
 J'ai supprimer le fichier style.css 
 
 NKOT LIBOUGA MICSON GIREL
+
+Contribution de Ashley Doumbe : j'ai appris à faire un fork et une Pull Request.
