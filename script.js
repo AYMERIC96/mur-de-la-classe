@@ -41,8 +41,39 @@ const cities = [
   { name: "Buea", region: "Sud-Ouest" },
   { name: "Kumba", region: "Sud-Ouest" },
   { name: "Mamfe", region: "Sud-Ouest" },
-  { name: "Tiko", region: "Sud-Ouest" }
+  { name: "Tiko", region: "Sud-Ouest" },
+  { name: "Ekondo-Titi", region: "Sud-Ouest" },
+  { name: "Bafang", region: "Ouest" },
+  { name: "Baham", region: "Ouest" },
+  { name: "Loum", region: "Littoral" },
+  { name: "Yabassi", region: "Littoral" },
+  { name: "Monatélé", region: "Centre" },
+  { name: "Lolodorf", region: "Sud" },
+  { name: "Campo", region: "Sud" },
+  { name: "Bétaré-Oya", region: "Est" },
+  { name: "Garoua-Boulaï", region: "Est" },
+  { name: "Lagdo", region: "Nord" },
+  { name: "Tcholliré", region: "Nord" },
+  { name: "Mora", region: "Extrême-Nord" },
+  { name: "Kaélé", region: "Extrême-Nord" },
+  { name: "Tignère", region: "Adamaoua" },
+  { name: "Djohong", region: "Adamaoua" },
+  { name: "Bali", region: "Nord-Ouest" },
+  { name: "Fundong", region: "Nord-Ouest" }
 ];
+
+const regionColors = {
+  "Adamaoua": "#fce4ec",
+  "Centre": "#e3f2fd",
+  "Est": "#e8f5e9",
+  "Extrême-Nord": "#fff3e0",
+  "Littoral": "#e0f7fa",
+  "Nord": "#fff8e1",
+  "Nord-Ouest": "#f3e5f5",
+  "Ouest": "#ede7f6",
+  "Sud": "#f1f8e9",
+  "Sud-Ouest": "#fbe9e7"
+};
 
 const grid = document.getElementById("cityGrid");
 const searchInput = document.getElementById("searchInput");
@@ -67,18 +98,18 @@ function renderCities() {
   const query = normalize(searchInput.value.trim());
   const selectedRegion = regionFilter.value;
 
-  const filtered = cities.filter(city => {
+  grid.innerHTML = "";
+  let visibleCount = 0;
+
+  cities.forEach((city, fullIndex) => {
     const matchesName = normalize(city.name).includes(query);
     const matchesRegion = selectedRegion === "Toutes" || city.region === selectedRegion;
-    return matchesName && matchesRegion;
-  });
+    if (!matchesName || !matchesRegion) return;
 
-  grid.innerHTML = "";
-  filtered.forEach((city, index) => {
     const card = document.createElement("article");
     card.className = "city-card";
-    card.style.animationDelay = `${Math.min(index * 35, 350)}ms`;
-    card.style.setProperty("--tint", ["#e4f3e9", "#fff3d4", "#fce8e8"][index % 3]);
+    card.style.animationDelay = `${Math.min(visibleCount * 35, 350)}ms`;
+    card.style.setProperty("--tint", regionColors[city.region] || "#e4f3e9");
 
     const top = document.createElement("div");
     top.className = "city-top";
@@ -88,7 +119,7 @@ function renderCities() {
 
     const number = document.createElement("span");
     number.className = "city-number";
-    number.textContent = String(index + 1).padStart(2, "0");
+    number.textContent = String(fullIndex + 1).padStart(2, "0");
 
     const tag = document.createElement("span");
     tag.className = "region-tag";
@@ -97,10 +128,12 @@ function renderCities() {
     top.append(heading, number);
     card.append(top, tag);
     grid.appendChild(card);
+
+    visibleCount += 1;
   });
 
-  resultCount.textContent = `${filtered.length} ville${filtered.length > 1 ? "s" : ""} affichée${filtered.length > 1 ? "s" : ""}`;
-  emptyState.hidden = filtered.length !== 0;
+  resultCount.textContent = `${visibleCount} ville${visibleCount > 1 ? "s" : ""} affichée${visibleCount > 1 ? "s" : ""}`;
+  emptyState.hidden = visibleCount !== 0;
 }
 
 searchInput.addEventListener("input", renderCities);
@@ -109,6 +142,13 @@ resetButton.addEventListener("click", () => {
   searchInput.value = "";
   regionFilter.value = "Toutes";
   renderCities();
+});
+
+searchInput.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") {
+    searchInput.value = "";
+    renderCities();
+  }
 });
 
 renderCities();
