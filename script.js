@@ -1,3 +1,22 @@
+/**
+ * Villes du Cameroun — script d'affichage interactif.
+ *
+ * Ce fichier contient :
+ *   - `cities`       : la liste complète des villes, chacune liée à une région.
+ *   - `regionColors` : une couleur de teinte (--tint) propre à chaque région.
+ *
+ * Le numéro affiché sur chaque carte est le RANG de la ville dans la liste
+ * complète (`fullIndex`) : il reste donc STABLE même après une recherche ou
+ * un filtrage par région.
+ *
+ * Raccourci clavier : la touche Échap vide la recherche et réaffiche toutes
+ * les villes du Cameroun.
+ *
+ * Fonctions principales :
+ *   - normalize()    : retire les accents pour une recherche insensible à la
+ *                      casse (é/è/ê -> e, etc.).
+ *   - renderCities() : construit les cartes selon le texte et la région choisis.
+ */
 const cities = [
   { name: "Bafoussam", region: "Ouest" },
   { name: "Dschang", region: "Ouest" },
@@ -82,6 +101,8 @@ const resultCount = document.getElementById("resultCount");
 const emptyState = document.getElementById("emptyState");
 const resetButton = document.getElementById("resetButton");
 
+// Les régions du filtre sont déduites automatiquement des données des villes,
+// puis triées selon l'ordre alphabétique français.
 const regions = [...new Set(cities.map(city => city.region))].sort((a, b) => a.localeCompare(b, "fr"));
 regions.forEach(region => {
   const option = document.createElement("option");
@@ -144,6 +165,7 @@ resetButton.addEventListener("click", () => {
   renderCities();
 });
 
+// Touche Échap : vide la recherche et réaffiche toutes les villes.
 searchInput.addEventListener("keydown", (event) => {
   if (event.key === "Escape") {
     searchInput.value = "";

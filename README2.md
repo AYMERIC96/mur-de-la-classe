@@ -195,3 +195,31 @@ git push origin main
 ## Bon à savoir
 
 Ce dépôt est une **copie indépendante**, pas un fork. Tu peux y travailler librement, mais tu ne pourras pas ouvrir de Pull Request vers le dépôt du prof depuis cette copie. Pour proposer une modification au prof, il faudra passer par un **Fork** (étape suivante du cours).
+---
+
+## Compte rendu de contribution
+
+Cette section documente les changements apportés au projet dans le cadre de
+la contribution « ElProfesor237 » sur la branche `ma-contribution`.
+
+### Fichiers modifiés, fichier par fichier
+
+- **`script.js`** : ajout de commentaires explicatifs et d'une documentation
+  de tête (données, couleurs par région, rangs stables, touche Échap),
+  commentaires avant la déduction des régions et avant le raccourci clavier.
+- **`index.html`** : ajout de la balise `meta theme-color`, d'attributs
+  `aria` supplémentaires (`aria-label`, `aria-controls`, `role="status"`)
+  et d'un bloc « À propos » dans le pied de page.
+- **`style.css`** : ajout d'un mode impression (`@media print`), d'un support
+  du thème sombre (`prefers-color-scheme: dark`) qui conserve l'identité
+  verte, et du style du bloc « À propos ».
+- **`README.md`** : ajout de la liste des dix régions, des fonctionnalités
+  avancées et d'un rappel du lancement rapide du site.
+- **`README2.md`** : ajout de cette section « Compte rendu de contribution ».
+
+### Note
+
+Ce dépôt reste une copie indépendante (pas un fork). Pour proposer une
+Pull Request au dépôt du professeur, il faut passer par un fork de
+`AYMERIC96/mur-de-la-classe` et pousser la branche `ma-contribution`
+vers ce fork.

@@ -126,6 +126,44 @@ Les contributions sont les bienvenues !
 
 6.  Ouvrez une Pull Request.
 
+## Les dix régions
+
+Le projet couvre les **dix régions administratives** du Cameroun :
+
+1. Adamaoua
+2. Centre
+3. Est
+4. Extrême-Nord
+5. Littoral
+6. Nord
+7. Nord-Ouest
+8. Ouest
+9. Sud
+10. Sud-Ouest
+
+La liste contient **plus de 60 villes**, au moins 6 par région. Chaque région
+possède sa propre couleur de teinte sur les cartes (`regionColors` dans
+`script.js`).
+
+## Fonctionnalités avancées
+
+-   Numérotation **stable** : chaque ville garde son rang dans la liste
+    complète, même après recherche ou filtrage.
+-   Couleur par région : une teinte propre (`--tint`) pour chacune des dix
+    régions, via l'objet `regionColors`.
+-   Touche **Échap** pour vider la recherche instantanément.
+-   Compteur de résultats « ville(s) affichée(s) en direct ».
+-   Accessibilité : lien « Aller au contenu », `:focus-visible`, message
+    `<noscript>`, attributs `aria`, favicon et balise `theme-color`.
+-   Mode **sombre** automatique (respecte `prefers-color-scheme`) tout en
+    conservant l'identité verte du projet.
+-   Mode **impression** optimisé.
+
+## Lancement rapide
+
+Ouvrez simplement `index.html` dans votre navigateur, ou lancez **Live
+Server** depuis VS Code. Aucune installation supplémentaire n'est requise.
+
 ## Licence
 
 Aucune licence n'est spécifiée pour le moment. Ajoutez un fichier

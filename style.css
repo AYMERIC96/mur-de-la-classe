@@ -106,3 +106,33 @@ footer span { color:rgba(255,255,255,.62); font-size:.8rem; }
 .discover:focus-visible {
   outline: 3px solid var(--green); outline-offset: 3px; border-radius: 6px;
 }
+/* — Mode impression — */
+@media print {
+  .hero, .topbar, .toolbar, .skip-link, .reset-button, .noscript-message, .about { display:none; }
+  body { background:#fff; color:#000; }
+  .container { max-width:100%; padding:10px 0; }
+  .results-line { margin:8px 2px; }
+  .city-grid { grid-template-columns:repeat(2,1fr); gap:10px; }
+  .city-card { box-shadow:none; border:1px solid #ccc; break-inside:avoid; }
+  h1, h2, #resultCount { color:#000; }
+  footer { background:none; color:#000; border-top:1px solid #999; }
+  footer span { color:#444; }
+}
+
+/* — Thème sombre (conserve l'identité verte) — */
+@media (prefers-color-scheme: dark) {
+  body { background:#0e1b14; color:#e8f1ec; }
+  .search-box, .filter-wrap, .city-card { background:#14271e; border-color:#2c4437; }
+  .search-box input, .filter-wrap select { color:#e8f1ec; }
+  .region-tag { background:#123d2b; color:#bfe6d2; }
+  .city-number { color:#6c7f74; }
+  .noscript-message { background:#1c2b23; color:#e8f1ec; }
+}
+
+/* — Bloc « À propos » — */
+.about {
+  margin:22px auto 0; max-width:640px;
+  padding-top:16px; border-top:1px solid rgba(255,255,255,.18);
+}
+.about h3 { margin:0 0 8px; font-weight:700; font-size:.95rem; }
+.about p { margin:0; color:rgba(255,255,255,.75); line-height:1.65; font-size:.85rem; }
