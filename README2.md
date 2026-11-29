@@ -154,7 +154,7 @@ Le projet est maintenant **dans ton compte**.
 ## Étape 9 : Récupérer les mises à jour du prof (plus tard)
 
 ```bash
-git pull upstream main
+
 git push origin main
 ```
 
