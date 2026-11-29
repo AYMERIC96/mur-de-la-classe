@@ -41,7 +41,8 @@ const cities = [
   { name: "Buea", region: "Sud-Ouest" },
   { name: "Kumba", region: "Sud-Ouest" },
   { name: "Mamfe", region: "Sud-Ouest" },
-  { name: "Tiko", region: "Sud-Ouest" }
+  { name: "tika", region: "Sud-Ouest" },
+  { name: "bamenda", region: "peace maker" }
 ];
 
 const grid = document.getElementById("cityGrid");
