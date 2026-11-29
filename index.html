@@ -16,28 +16,23 @@
 
     <!-- modification de Goni abakar -->
       <!-- bouton burger-menu mobile -->
-      <button id="burgerBtn" aria-label="Menu">
-        <span class="burger-bar"></span>
-        <span class="burger-bar"></span>
-        <span class="burger-bar"></span>
-      </button>
+        <button id="burgerBtn" aria-label="Menu">☰</button>
+        <div id="navLinks" class="menu">
+          <a href="#explorer">Explorer</a>
+        </div>
 
-      <div id="navLinks" class="menu">
-        <a href="#explorer">Explorer</a>
-      </div>
+        <style>
+          /* Cacher le bouton burger sur PC et l'afficher sur mobile */
+          #burgerBtn { display: none; background: none; border: none; font-size: 1.5rem; cursor: pointer; color: inherit; }
+          
+          @media (max-width: 768px) {
+            #burgerBtn { display: block; }
+            #navLinks { display: none; flex-direction: column; position: absolute; top: 100%; left: 0; right: 0; background: rgba(0, 0, 0, 0.9); padding: 1rem; }
+            #navLinks.show { display: flex; }
+            .topbar { position: relative; }
+          }
+        </style>
 
-      <style>
-        /* Cacher le bouton burger sur PC et l'afficher sur mobile */
-        #burgerBtn { display: none; background: none; border: none; font-size: 1.5rem; cursor: pointer; color: inherit; }
-        
-        @media (max-width: 768px) {
-          #burgerBtn { display: block; }
-          #navLinks { display: none; flex-direction: column; position: absolute; top: 100%; left: 0; right: 0; background: rgba(0, 0, 0, 0.9); padding: 1rem; }
-          #navLinks.show { display: flex; }
-          .topbar { position: relative; }
-        }
-      </style>
-      
     <!-- fin de modification -->
 
     </nav>
