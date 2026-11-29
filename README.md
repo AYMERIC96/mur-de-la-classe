@@ -140,3 +140,6 @@ J'ai supprimer le fichier style.css
 KOUYATE BOURAMA BALLA PIERRE CLAVERS 23G00591 (chef)
 KOOH DIMALA FRIDA MIRANDA
 KAMDOUM KAMDEM WENDY
+Projet reçu et Modifié par l'équipe Kurain, ajout de villes et changement de couleurs // Modifier par Toutou Caleb
+
+

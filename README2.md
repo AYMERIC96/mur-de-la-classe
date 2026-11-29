@@ -198,3 +198,19 @@ Ce dépôt est une **copie indépendante**, pas un fork. Tu peux y travailler li
 KOUYATE BOURAMA BALLA PIERRE CLAVERS 23G00591 (chef)
 KOOH DIMALA FRIDA MIRANDA
 KAMDOUM KAMDEM WENDY
+
+**Titre :** Ajout du fichier CSS et modification du script JavaScript
+
+**Description :**
+
+Bonjour, mon nom est VICTOR MAMBO 
+
+Dans cette contribution, j'ai effectué les modifications suivantes :
+
+- Ajout d'un fichier `style.css`.
+- Modification du fichier `script.js`.
+- Modification du fichier `index.html`.
+
+Ces modifications ont pour objectif de compléter et d'améliorer le projet existant.
+
+Merci pour votre attention.
