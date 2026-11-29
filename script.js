@@ -1,4 +1,9 @@
 const cities = [
+  { name: "Douala", region: "Littoral" },
+  { name: "Yaoundé", region: "Centre" },
+  { name: "Bafoussam", region: "Ouest" },
+  { name: "Bangangté", region: "Ouest" },
+  { name: "Édéa", region: "Littoral" },
 
   { name: "Mbalmayo", region: "Centre" }, 
   { name: "Bafia", region: "Centre" },
@@ -40,20 +45,32 @@ const cities = [
 const grid = document.getElementById("cityGrid");
 const searchInput = document.getElementById("searchInput");
 const regionFilter = document.getElementById("regionFilter");
-const resultCount = document.getElementById("resultCount");
+const resultCount = document.getElementById("resultCount") || document.createElement("p");
+if (!resultCount.isConnected) {
+  resultCount.id = "resultCount";
+  resultCount.setAttribute("aria-live", "polite");
+  grid.before(resultCount);
+}
 const emptyState = document.getElementById("emptyState");
-const resetButton = document.getElementById("resetButton");
+const resetButton = document.getElementById("resetButton") || document.createElement("button");
+if (!resetButton.isConnected) {
+  resetButton.id = "resetButton";
+  resetButton.type = "button";
+  resetButton.className = "reset-button";
+  resetButton.textContent = "Réinitialiser";
+  resultCount.after(resetButton);
+}
 const weatherForm = document.getElementById("weatherForm");
 const weatherCitySelect = document.getElementById("weatherCity");
 const weatherButton = weatherForm.querySelector("button");
 const weatherStatus = document.getElementById("weatherStatus");
 const weatherResult = document.getElementById("weatherResult");
 
-const regions = [...new Set(cities.map(city => city.country))].sort((a, b) => a.localeCompare(b, "fr"));
-regions.forEach(country => {
+const regions = [...new Set(cities.map(city => city.region))].sort((a, b) => a.localeCompare(b, "fr"));
+regions.forEach(region => {
   const option = document.createElement("option");
-  option.value = country;
-  option.textContent = country;
+  option.value = region;
+  option.textContent = region;
   regionFilter.appendChild(option);
 });
 
@@ -183,7 +200,7 @@ function renderCities() {
 
   const filtered = cities.filter(city => {
     const matchesName = normalize(city.name).includes(query);
-    const matchesRegion = selectedRegion === "Toutes" || city.country === selectedRegion;
+    const matchesRegion = selectedRegion === "Toutes" || city.region === selectedRegion;
     return matchesName && matchesRegion;
   });
 
@@ -206,7 +223,7 @@ function renderCities() {
 
     const tag = document.createElement("span");
     tag.className = "region-tag";
-    tag.textContent = city.country;
+    tag.textContent = city.region;
 
     top.append(heading, number);
     card.append(top, tag);
