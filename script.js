@@ -41,7 +41,8 @@ const cities = [
   { name: "Buea", region: "Sud-Ouest" },
   { name: "Kumba", region: "Sud-Ouest" },
   { name: "Mamfe", region: "Sud-Ouest" },
-  { name: "Tiko", region: "Sud-Ouest" }
+  { name: "Tiko", region: "Sud-Ouest" },
+  { name: "Makari", region: "Extrême-Nord" }
 ];
 
 const grid = document.getElementById("cityGrid");
@@ -112,3 +113,15 @@ resetButton.addEventListener("click", () => {
 });
 
 renderCities();
+
+// ajout de Goni Abakar
+const burgerBtn = document.getElementById('burgerBtn');
+const navLinks =  document.getElementById('navLinks');
+
+if (burgerMenu && navLinks){
+  burgerBtn.addEventListener('click', ()=> {
+    navLinks.classList.toggle('active');
+  });
+
+
+}
