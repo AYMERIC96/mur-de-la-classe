@@ -14,8 +14,8 @@ html { scroll-behavior: smooth; }
 body { margin: 0; background: var(--paper); color: var(--ink); font-family: 'DM Sans', sans-serif; }
 .hero {
   min-height: 440px; position: relative; overflow: hidden; color: white;
-  background: linear-gradient(120deg, rgba(4,48,34,.97), rgba(7,119,72,.88)),
-              radial-gradient(circle at 80% 20%, #f4c542, transparent 35%);
+  background: linear-gradient(120deg, rgba(11, 216, 151, 0.97), rgba(255, 255, 255, 0.88)),
+              radial-gradient(circle at 80% 20%, #ca70d6, transparent 35%);
   padding: 24px max(6vw, 24px) 76px;
 }
 .topbar { display:flex; justify-content:space-between; align-items:center; max-width:1180px; margin:auto; }

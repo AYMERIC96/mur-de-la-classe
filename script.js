@@ -1,47 +1,44 @@
 const cities = [
-  { name: "Bafoussam", region: "Ouest" },
-  { name: "Dschang", region: "Ouest" },
-  { name: "Mbouda", region: "Ouest" },
-  { name: "Bangangté", region: "Ouest" },
-  { name: "Foumban", region: "Ouest" },
-  { name: "Douala", region: "Littoral" },
-  { name: "Edéa", region: "Littoral" },
-  { name: "Nkongsamba", region: "Littoral" },
-  { name: "Manjo", region: "Littoral" },
-  { name: "Yaoundé", region: "Centre" },
-  { name: "Mbalmayo", region: "Centre" },
-  { name: "Bafia", region: "Centre" },
-  { name: "Eséka", region: "Centre" },
-  { name: "Obala", region: "Centre" },
-  { name: "Ebolowa", region: "Sud" },
-  { name: "Kribi", region: "Sud" },
+  { name: "Kaboul", country: "Afghanistan" },
+  { name: "Lusaka", country: "Zambie" },
+  { name: "Ankara", country: "Turquie" },
+  { name: "Berne", country: "Suisse" },
+  { name: "Khartoum", country: "Soudan" },
+  { name: "Douala", country: "Cameroon" },
+  { name: "Bafoussam", country: "Cameroon" },
+  { name: "Edéa", country: "Cameroon" },
+  { name: "Doha", country: "Qatar" },
+  { name: "New Delhi", country: "Inde" },
+  { name: "Lisbonne", country: "Portugal" },
+  { name: "Porto", country: "Portugal" },
+  { name: "Mascate", country: "Oman" },
+  { name: "Tripolie", country: "Libye" },
+  { name: "Paris", country: "France" },
+  { name: "Lille", country: "France" },
+  { name: "Nantes", country: "France" },
+  { name: "Marseille", country: "France" },
+  { name: "Bordeaux", country: "France" },
+  { name: "Madrid", country: "Espagne" },
+  { name: "Barcelone", country: "Espagne" },
+  { name: "Seville", country: "Espagne" },
+  { name: "Washington", country: "Etat-Unis" },
+  { name: "Libreville", country: "Gabon" },
+  { name: "Abuja", country: "Nigeria" },
   { name: "Sangmélima", region: "Sud" },
-  { name: "Ambam", region: "Sud" },
-  { name: "Bertoua", region: "Est" },
-  { name: "Batouri", region: "Est" },
-  { name: "Abong-Mbang", region: "Est" },
-  { name: "Yokadouma", region: "Est" },
-  { name: "Garoua", region: "Nord" },
-  { name: "Guider", region: "Nord" },
-  { name: "Figuil", region: "Nord" },
-  { name: "Poli", region: "Nord" },
-  { name: "Maroua", region: "Extrême-Nord" },
-  { name: "Kousséri", region: "Extrême-Nord" },
-  { name: "Mokolo", region: "Extrême-Nord" },
-  { name: "Yagoua", region: "Extrême-Nord" },
-  { name: "Ngaoundéré", region: "Adamaoua" },
-  { name: "Meiganga", region: "Adamaoua" },
-  { name: "Tibati", region: "Adamaoua" },
-  { name: "Banyo", region: "Adamaoua" },
-  { name: "Bamenda", region: "Nord-Ouest" },
-  { name: "Kumbo", region: "Nord-Ouest" },
-  { name: "Wum", region: "Nord-Ouest" },
-  { name: "Ndop", region: "Nord-Ouest" },
-  { name: "Limbe", region: "Sud-Ouest" },
-  { name: "Buea", region: "Sud-Ouest" },
-  { name: "Kumba", region: "Sud-Ouest" },
-  { name: "Mamfe", region: "Sud-Ouest" },
-  { name: "Tiko", region: "Sud-Ouest" }
+  { name: "Porto-Novo", country: "Benin" },
+  { name: "Cotonou", country: "Benin" },
+  { name: "Canberra", country: "Australie" },
+  { name: "Gaborone", country: "Botswana" },
+  { name: "Ouagadougou", country: "Burkina Faso" },
+  { name: "Pretoria", country: "Afrique du Sud" },
+  { name: "Manschester", counrty: "Angleterre" },
+  { name: "Tokyo", country: "Japon" },
+  { name: "Anfield", counrty: "Angleterre" },
+  { name: "Londres", counrty: "Angleterre" },
+  { name: "Buea", region: "Cameroun" },
+  { name: "Stuttgart", country: "Allemagne" },
+  { name: "Frankfurt", country: "Allemagne" },
+  { name: "Berlin", country: "Allemagne" }
 ];
 
 const grid = document.getElementById("cityGrid");
@@ -56,11 +53,11 @@ const weatherButton = weatherForm.querySelector("button");
 const weatherStatus = document.getElementById("weatherStatus");
 const weatherResult = document.getElementById("weatherResult");
 
-const regions = [...new Set(cities.map(city => city.region))].sort((a, b) => a.localeCompare(b, "fr"));
-regions.forEach(region => {
+const regions = [...new Set(cities.map(city => city.country))].sort((a, b) => a.localeCompare(b, "fr"));
+regions.forEach(country => {
   const option = document.createElement("option");
-  option.value = region;
-  option.textContent = region;
+  option.value = country;
+  option.textContent = country;
   regionFilter.appendChild(option);
 });
 
@@ -190,7 +187,7 @@ function renderCities() {
 
   const filtered = cities.filter(city => {
     const matchesName = normalize(city.name).includes(query);
-    const matchesRegion = selectedRegion === "Toutes" || city.region === selectedRegion;
+    const matchesRegion = selectedRegion === "Toutes" || city.country === selectedRegion;
     return matchesName && matchesRegion;
   });
 
@@ -213,7 +210,7 @@ function renderCities() {
 
     const tag = document.createElement("span");
     tag.className = "region-tag";
-    tag.textContent = city.region;
+    tag.textContent = city.country;
 
     top.append(heading, number);
     card.append(top, tag);
