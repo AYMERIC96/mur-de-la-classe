@@ -92,14 +92,14 @@ git remote -v
 Tu vois maintenant `upstream` vers `AYMERIC96`.
 
 ---
-
+--------------------
 ## Étape 5 : Ajouter TON dépôt comme `origin`
 
 ```bash
 git remote add origin https://github.com/PSEUDO/mur-de-la-classe.git
 git remote -v
 ```
-
+----------------------
 *Explication :* tu as maintenant deux adresses :
 
 | Nom | Pointe vers | Rôle |

@@ -3,9 +3,10 @@ const cities = [
   { name: "Bafang", region: "Ouest" },
   { name: "Dschang", region: "Ouest" },
   { name: "Mbouda", region: "Ouest" },
-  { name: "Bangangté", region: "Ouest" },
-  { name: "Foumban", region: "Ouest" },
+  { name: "Bangangté", region: "Ouest" },  
+   { name: "Banga", region: "Ouest" },
   { name: "Douala", region: "Littoral" },
+   { name: "Nkongsamba", region: "Littoral" },
   { name: "Manjo", region: "Littoral" },
   { name: "Yaoundé", region: "Centre" },
   { name: "Mbalmayo", region: "Centre" },
@@ -111,3 +112,4 @@ resetButton.addEventListener("click", () => {
 });
 
 renderCities();
+ 
