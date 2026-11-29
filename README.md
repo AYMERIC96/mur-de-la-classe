@@ -133,5 +133,5 @@ Aucune licence n'est spécifiée pour le moment. Ajoutez un fichier
 la réutilisation et la modification du code.
 
 ------------------------------------------------------------------------
-
-Développé avec ❤️ pour mettre en valeur les villes du Cameroun. 🇨🇲
+Projet reçu et Modifié par l'équipe Kurain, ajout de villes et changement de couleurs // Modifier par Toutou Caleb
+projet recu et modifie:ajout des villes konoha, bruno et region mars, orochimaru et modif de la couleur h1 span en green-dark//KANGUE BEHALAL
