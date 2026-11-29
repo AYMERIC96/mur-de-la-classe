@@ -62,6 +62,14 @@ regions.forEach(region => {
 function normalize(value) {
   return value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 }
+const action = document.querySelector(".action")
+action.addEventListener("click",()=>{
+  alert("yo bro")
+})
+const topo = document.querySelector(".topo")
+topo.addEventListener("click",()=>{
+  alert("tipo")
+})
 
 function renderCities() {
   const query = normalize(searchInput.value.trim());
