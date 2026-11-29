@@ -143,5 +143,10 @@ J'ai supprimer le fichier style.css
 
 NKOT LIBOUGA MICSON GIREL
 
+## Contribution de BEL EDAMBO MAC ARTHUR
 
-Nom et matricule:BEL EDAMBO MAC ARTHUR 23G00040
+- Ajout de ma présentation au Mur de la classe dans `index.html`.
+- Rétablissement de `style.css` et ajout du style du Mur de la classe.
+- Ajout de Bafang et Loum à la liste des villes dans `script.js`.
+
+BEL EDAMBO MAC ARTHUR 23G00040
