@@ -211,3 +211,7 @@ Dans cette contribution, j'ai effectué les modifications suivantes :
 Ces modifications ont pour objectif de compléter et d'améliorer le projet existant.
 
 Merci pour votre attention.
+
+## Vérifier une contribution avant la Pull Request
+
+Sur une branche de travail, utiliser `git status`, `git diff` puis `git diff --check` avant le commit. Après le push, vérifier la liste des fichiers modifiés dans GitHub et décrire les changements et les tests réellement effectués. Si une PR est fermée et qu’une nouvelle est demandée, créer une nouvelle branche depuis la version actuelle du dépôt amont, puis ouvrir une nouvelle PR vers `main`.
