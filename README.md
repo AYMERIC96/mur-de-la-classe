@@ -135,4 +135,4 @@ la réutilisation et la modification du code.
 ------------------------------------------------------------------------
 Projet reçu et Modifié par l'équipe Kurain, ajout de villes et changement de couleurs // Modifier par Toutou Caleb
 
-
+## Contribution de Tonye Hilde : présentation ajoutée, style du mur (style.css)

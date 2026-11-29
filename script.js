@@ -248,5 +248,8 @@ weatherForm.addEventListener("submit", async event => {
     weatherCitySelect.disabled = false;
   }
 });
+const murTitre = document.getElementById('mur-de-la-classe');
+if (murTitre) { murTitre.textContent += ' (' + document.querySelectorAll('#mur-de-la-classe + ul li').length + ' présentations)'; }
 
 renderCities();
+
