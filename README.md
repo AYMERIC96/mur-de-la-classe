@@ -136,3 +136,11 @@ la réutilisation et la modification du code.
 Projet reçu et Modifié par l'équipe Kurain, ajout de villes et changement de couleurs // Modifier par Toutou Caleb
 
 
+
+## Vérifications fonctionnelles proposées
+
+- Rechercher `Edea` : la recherche doit retrouver Édéa malgré les accents.
+- Sélectionner Littoral ou Ouest : seules les villes de la région doivent apparaître.
+- Réinitialiser : toutes les villes doivent réapparaître.
+- Consulter la météo : une connexion Internet est nécessaire pour Open-Meteo ; en cas d’échec, un message doit être affiché.
+- Naviguer au clavier : les commandes doivent présenter un indicateur de focus visible.
