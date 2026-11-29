@@ -1,6 +1,21 @@
 const cities = [
-
-  { name: "Mbalmayo", region: "Centre" }, 
+  // Ouest, Littoral et Yaoundé avaient disparu de la liste : rétablis par Augustin
+  { name: "Bafoussam", region: "Ouest" },
+  { name: "Dschang", region: "Ouest" },
+  { name: "Mbouda", region: "Ouest" },
+  { name: "Bangangté", region: "Ouest" },
+  { name: "Foumban", region: "Ouest" },
+  { name: "Bafang", region: "Ouest" }, // Augustin
+  { name: "Foumbot", region: "Ouest" }, // Augustin
+  { name: "Douala", region: "Littoral" },
+  { name: "Edéa", region: "Littoral" },
+  { name: "Nkongsamba", region: "Littoral" },
+  { name: "Manjo", region: "Littoral" },
+  { name: "Loum", region: "Littoral" }, // Augustin
+  { name: "Yaoundé", region: "Centre" },
+  { name: "Akonolinga", region: "Centre" }, // Augustin
+  { name: "Nanga-Eboko", region: "Centre" }, // Augustin
+  { name: "Mbalmayo", region: "Centre" },
   { name: "Bafia", region: "Centre" },
   { name: "Eséka", region: "Centre" },
   { name: "Obala", region: "Centre" },
@@ -49,11 +64,12 @@ const weatherButton = weatherForm.querySelector("button");
 const weatherStatus = document.getElementById("weatherStatus");
 const weatherResult = document.getElementById("weatherResult");
 
-const regions = [...new Set(cities.map(city => city.country))].sort((a, b) => a.localeCompare(b, "fr"));
-regions.forEach(country => {
+// Correction (Augustin) : les villes ont une propriété "region", pas "country"
+const regions = [...new Set(cities.map(city => city.region))].sort((a, b) => a.localeCompare(b, "fr"));
+regions.forEach(region => {
   const option = document.createElement("option");
-  option.value = country;
-  option.textContent = country;
+  option.value = region;
+  option.textContent = region;
   regionFilter.appendChild(option);
 });
 
@@ -183,7 +199,7 @@ function renderCities() {
 
   const filtered = cities.filter(city => {
     const matchesName = normalize(city.name).includes(query);
-    const matchesRegion = selectedRegion === "Toutes" || city.country === selectedRegion;
+    const matchesRegion = selectedRegion === "Toutes" || city.region === selectedRegion;
     return matchesName && matchesRegion;
   });
 
@@ -206,7 +222,7 @@ function renderCities() {
 
     const tag = document.createElement("span");
     tag.className = "region-tag";
-    tag.textContent = city.country;
+    tag.textContent = city.region;
 
     top.append(heading, number);
     card.append(top, tag);

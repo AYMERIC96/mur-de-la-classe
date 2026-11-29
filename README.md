@@ -135,4 +135,20 @@ la réutilisation et la modification du code.
 ------------------------------------------------------------------------
 Projet reçu et Modifié par l'équipe Kurain, ajout de villes et changement de couleurs // Modifier par Toutou Caleb
 
+## Corrections apportées par Augustin
+
+Après plusieurs fusions, le site ne fonctionnait plus. Voici ce qui a été réparé :
+
+| Problème | Fichier | Correction |
+|---|---|---|
+| Aucune ville ne s'affichait (erreur `Cannot read properties of null`) | `index.html` | Rétablissement de `#resultCount` et du bouton `#resetButton` attendus par le script |
+| Le bouton « Consulter la météo » ne réagissait pas (le script s'arrêtait avant) | `index.html` | Même correction : le script va maintenant jusqu'au bout |
+| Le filtre de régions était vide et les étiquettes de région aussi | `script.js` | Les villes utilisent `region`, pas `country` |
+| Les régions Ouest et Littoral, et Yaoundé, avaient disparu | `script.js` | Villes rétablies + 5 nouvelles (Bafang, Foumbot, Loum, Akonolinga, Nanga-Eboko) |
+| Le panneau météo et le Mur de la classe n'avaient aucun style | `style.css` | Ajout de leurs styles |
+| Le texte du haut de page était noir sur fond vert (illisible) | `style.css` | Texte passé en blanc |
+| La section `#explorer` n'était pas fermée | `index.html` | Ajout de la balise `</section>` |
+
+Pour tester : ouvrir `index.html` avec Live Server, filtrer par « Ouest », puis consulter la météo de Douala.
+
 
