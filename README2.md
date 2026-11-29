@@ -195,4 +195,3 @@ git push origin main
 ## Bon à savoir
 
 Ce dépôt est une **copie indépendante**, pas un fork. Tu peux y travailler librement, mais tu ne pourras pas ouvrir de Pull Request vers le dépôt du prof depuis cette copie. Pour proposer une modification au prof, il faudra passer par un **Fork** (étape suivante du cours).
-## pour le tp precedant ancien projet 
