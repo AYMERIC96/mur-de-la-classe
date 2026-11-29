@@ -208,6 +208,14 @@ Dans cette contribution, j'ai effectué les modifications suivantes :
 - Modification du fichier `script.js`.
 - Modification du fichier `index.html`.
 
+## Contribution de Ybauddavy
+
+- Correction de la logique de filtrage des régions.
+- Amélioration de la recherche des villes.
+- Ajout du compteur de résultats.
+- Amélioration de l'expérience utilisateur.
+
 Ces modifications ont pour objectif de compléter et d'améliorer le projet existant.
 
 Merci pour votre attention.
+
