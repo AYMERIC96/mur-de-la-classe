@@ -9,7 +9,9 @@
   --muted: #718078;
   --paper: #f6f8f5;
 }
-* { box-sizing: border-box; }
+* {
+   box-sizing: border-box; 
+}
 html { scroll-behavior: smooth; }
 body { margin: 0; background: var(--paper); color: var(--ink); font-family: 'DM Sans', sans-serif; }
 .hero {
@@ -85,4 +87,43 @@ footer span { color:rgba(255,255,255,.62); font-size:.8rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior:auto !important; animation-duration:.01ms !important; transition-duration:.01ms !important; }
+}
+
+.explorer-intro {
+  margin: 35px 0 22px;
+}
+
+.explorer-intro h2 {
+  color: var(--green);
+}
+
+.explorer-intro p {
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.search-box:focus-within,
+.filter-wrap:focus-within {
+  border-color: var(--green);
+  box-shadow: 0 0 0 3px rgba(8, 122, 75, .12);
+}
+
+.reset-button {
+  padding: 9px 14px;
+  border-radius: 8px;
+  transition: background .2s, color .2s;
+}
+
+.reset-button:hover {
+  background: var(--green);
+  color: white;
+}
+
+.city-card {
+  cursor: default;
+}
+
+.city-card:focus-within {
+  outline: 2px solid var(--green);
+  outline-offset: 3px;
 }

@@ -52,8 +52,8 @@ const weatherCitySelect = document.getElementById("weatherCity");
 const weatherButton = weatherForm.querySelector("button");
 const weatherStatus = document.getElementById("weatherStatus");
 const weatherResult = document.getElementById("weatherResult");
-// Script de personnalisation et d'interactions ajouté par Audrey
-const regions = [...new Set(cities.map(city => city.country))].sort((a, b) => a.localeCompare(b, "fr"));
+
+const regions = [...new Set(cities.map(city => city.region))].sort((a, b) => a.localeCompare(b, "fr"));
 regions.forEach(country => {
   const option = document.createElement("option");
   option.value = country;
@@ -69,7 +69,11 @@ cities.forEach(city => {
 });
 
 function normalize(value) {
-  return value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  return value
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .trim();
 }
 
 function getWeatherDescription(code) {
@@ -186,9 +190,14 @@ function renderCities() {
   const selectedRegion = regionFilter.value;
 
   const filtered = cities.filter(city => {
-    const matchesName = normalize(city.name).includes(query);
-    const matchesRegion = selectedRegion === "Toutes" || city.country === selectedRegion;
+   const matchesName =
+  normalize(city.name).includes(query) ||
+  normalize(city.region).includes(query);
+    const matchesRegion = selectedRegion === "Toutes" || city.region === selectedRegion;
     return matchesName && matchesRegion;
+
+    resultCount.textContent =
+  `${filtered.length} ville(s) trouvée(s) sur ${cities.length}`;
   });
 
   grid.innerHTML = "";
@@ -210,7 +219,7 @@ function renderCities() {
 
     const tag = document.createElement("span");
     tag.className = "region-tag";
-    tag.textContent = city.country;
+    tag.textContent = city.region;
 
     top.append(heading, number);
     card.append(top, tag);

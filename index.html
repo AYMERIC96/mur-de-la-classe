@@ -36,6 +36,13 @@
       <p class="section-copy">Recherchez une ville ou filtrez la liste selon son pays.</p>
     </section>
 
+    <div class="results-line">
+  <p id="resultCount"></p>
+  <button id="resetButton" class="reset-button" type="button">
+    Réinitialiser
+  </button>
+</div>
+
     <section id="weather" class="weather-panel" aria-labelledby="weatherTitle">
       <div class="weather-heading">
         <p class="eyebrow dark">Conditions actuelles</p>
@@ -71,36 +78,52 @@
       </article>
     </section>
 
-    <section id="explorer" aria-label="Explorer les villes du Cameroun">
-      <section class="toolbar" aria-label="Recherche et filtres">
-        <label class="search-box">
-          <span aria-hidden="true">⌕</span>
-          <input id="searchInput" type="search" placeholder="Rechercher une ville..." autocomplete="off">
-        </label>
-        <label class="filter-wrap">
-          <span class="sr-only">Filtrer par région</span>
-          <select id="regionFilter">
-            <option value="Toutes">Toutes les régions</option>
-          </select>
-        </label>
-      </section>
+   
+<section id="explorer" aria-label="Explorer les villes du Cameroun">
+  <section class="toolbar" aria-label="Recherche et filtres">
+    <label class="search-box">
+      <span aria-hidden="true">⌕</span>
+      <input id="searchInput" type="search" placeholder="Rechercher une ville..." autocomplete="off">
+    </label>
 
-    <section id="cityGrid" class="city-grid" aria-label="Liste des villes du Cameroun"></section>
-    <p id="emptyState" class="empty-state" hidden>Aucune ville ne correspond à votre recherche.</p>
+    <label class="filter-wrap">
+      <span class="sr-only">Filtrer par région</span>
+      <select id="regionFilter">
+        <option value="Toutes">Toutes les régions</option>
+      </select>
+    </label>
+    <div class="explorer-intro">
+  <h2>Explorez le Cameroun</h2>
+  <p>Découvrez les villes, leurs régions et leurs particularités.</p>
+</div>
+  </section>
 
-    <section aria-labelledby="mur-de-la-classe">
-      <h2 id="mur-de-la-classe">Mur de la classe</h2>
-      <ul>
-        <!-- Ajoutez votre présentation ci-dessous -->
-        <li>Darielle : je suis Talla Darielle et j'aime la tech</li>
-      </ul>
-    </section>
-  </main>
+  <div class="results-line">
+    <p id="resultCount"></p>
+    <button id="resetButton" class="reset-button" type="button">
+      Réinitialiser
+    </button>
+  </div>
 
-  <footer>
-    <p>🇨🇲 Fait avec ardeur et passion pour le Cameroun.</p> <!-- Toutou Caleb-->
-    <span>Une sélection de villes et localités — liste non exhaustive.</span>
-  </footer> 
-  <li>jason : je me nomme kana tsague arol jason , etudiants en genie logiciel 4 à lecole nationale superieure polytechnique de douala</li>
+  <section id="cityGrid" class="city-grid" aria-label="Liste des villes du Cameroun"></section>
+
+  <p id="emptyState" class="empty-state" hidden>
+    Aucune ville ne correspond à votre recherche.
+  </p>
+</section>
+
+<section aria-labelledby="mur-de-la-classe">
+  <h2 id="mur-de-la-classe">Mur de la classe</h2>
+  <ul>
+    <!-- Ajoutez votre présentation ci-dessous -->
+     <li>Darielle : je suis Talla Darielle et j'aime la tech</li>
+    <li>ybauddavy : motivation tech : Coder-Innover-apprendre</li>
+  </ul>
+</section>
+</main>
+ <p>Caleb:Équipe Kurain</p>
+<footer>
+
+ 
 </body>
 </html>
