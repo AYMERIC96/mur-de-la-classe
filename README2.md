@@ -195,3 +195,23 @@ git push origin main
 ## Bon à savoir
 
 Ce dépôt est une **copie indépendante**, pas un fork. Tu peux y travailler librement, mais tu ne pourras pas ouvrir de Pull Request vers le dépôt du prof depuis cette copie. Pour proposer une modification au prof, il faudra passer par un **Fork** (étape suivante du cours).
+
+**Titre :** Ajout du fichier CSS et modification du script JavaScript
+
+**Description :**
+
+Bonjour, mon nom est VICTOR MAMBO 
+
+Dans cette contribution, j'ai effectué les modifications suivantes :
+
+- Ajout d'un fichier `style.css`.
+- Modification du fichier `script.js`.
+- Modification du fichier `index.html`.
+
+Ces modifications ont pour objectif de compléter et d'améliorer le projet existant.
+
+Merci pour votre attention.
+
+## Vérifier une contribution avant la Pull Request
+
+Sur une branche de travail, utiliser `git status`, `git diff` puis `git diff --check` avant le commit. Après le push, vérifier la liste des fichiers modifiés dans GitHub et décrire les changements et les tests réellement effectués. Si une PR est fermée et qu’une nouvelle est demandée, créer une nouvelle branche depuis la version actuelle du dépôt amont, puis ouvrir une nouvelle PR vers `main`.

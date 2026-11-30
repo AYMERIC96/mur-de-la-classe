@@ -154,4 +154,11 @@ NKOT LIBOUGA MICSON GIREL
 - Rétablissement de `style.css` et ajout du style du Mur de la classe.
 - Ajout de Bafang et Loum à la liste des villes dans `script.js`.
 
-BEL EDAMBO MAC ARTHUR 23G00040
+
+## Vérifications fonctionnelles proposées
+
+- Rechercher `Edea` : la recherche doit retrouver Édéa malgré les accents.
+- Sélectionner Littoral ou Ouest : seules les villes de la région doivent apparaître.
+- Réinitialiser : toutes les villes doivent réapparaître.
+- Consulter la météo : une connexion Internet est nécessaire pour Open-Meteo ; en cas d’échec, un message doit être affiché.
+- Naviguer au clavier : les commandes doivent présenter un indicateur de focus visible.

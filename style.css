@@ -88,3 +88,16 @@ footer span { color:rgba(255,255,255,.62); font-size:.8rem; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior:auto !important; animation-duration:.01ms !important; transition-duration:.01ms !important; }
 }
+
+/* Accessibilité et lisibilité des commandes */
+.search-box:focus-within, .filter-wrap:focus-within, button:focus-visible, a:focus-visible, select:focus-visible { outline: 3px solid #087a4b; outline-offset: 3px; }
+#resultCount { margin-top: 18px; }
+#resetButton { margin: 10px 0 18px; padding: 8px 12px; }
+.weather-panel { background: white; border: 1px solid #e2e9e3; border-radius: 16px; padding: 24px; margin-bottom: 28px; }
+.weather-controls { display: flex; flex-wrap: wrap; gap: 12px; margin: 12px 0; }
+.weather-controls select, .weather-button { font: inherit; padding: 10px; border-radius: 8px; max-width: 100%; }
+.weather-button { background: #087a4b; color: white; border: 0; cursor: pointer; }
+.weather-button:disabled { opacity: .6; cursor: wait; }
+.weather-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 12px; }
+.weather-stats dd { margin: 4px 0; font-weight: 700; }
+.topbar-note { color: #fff; }

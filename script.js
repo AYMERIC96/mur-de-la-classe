@@ -1,17 +1,11 @@
 const cities = [
-  { name: "Bafoussam", region: "Ouest" },
-  { name: "Dschang", region: "Ouest" },
-  { name: "Mbouda", region: "Ouest" },
-  { name: "Bangangté", region: "Ouest" },
-  { name: "Bafang", region: "Ouest" },
-  { name: "Foumban", region: "Ouest" },
   { name: "Douala", region: "Littoral" },
-  { name: "Edéa", region: "Littoral" },
-  { name: "Loum", region: "Littoral" },
-  { name: "Nkongsamba", region: "Littoral" },
-  { name: "Manjo", region: "Littoral" },
   { name: "Yaoundé", region: "Centre" },
-  { name: "Mbalmayo", region: "Centre" },
+  { name: "Bafoussam", region: "Ouest" },
+  { name: "Bangangté", region: "Ouest" },
+  { name: "Édéa", region: "Littoral" },
+
+  { name: "Mbalmayo", region: "Centre" }, 
   { name: "Bafia", region: "Centre" },
   { name: "Eséka", region: "Centre" },
   { name: "Obala", region: "Centre" },
@@ -50,9 +44,34 @@ const cities = [
 const grid = document.getElementById("cityGrid");
 const searchInput = document.getElementById("searchInput");
 const regionFilter = document.getElementById("regionFilter");
-const resultCount = document.getElementById("resultCount");
+const resultCount = document.getElementById("resultCount") || document.createElement("p");
+if (!resultCount.isConnected) {
+  resultCount.id = "resultCount";
+  resultCount.setAttribute("aria-live", "polite");
+  grid.before(resultCount);
+}
 const emptyState = document.getElementById("emptyState");
-const resetButton = document.getElementById("resetButton");
+const resetButton = document.getElementById("resetButton") || document.createElement("button");
+if (!resetButton.isConnected) {
+  resetButton.id = "resetButton";
+  resetButton.type = "button";
+  resetButton.className = "reset-button";
+  resetButton.textContent = "Réinitialiser";
+  resultCount.after(resetButton);
+}
+const weatherForm = document.getElementById("weatherForm");
+const weatherCitySelect = document.getElementById("weatherCity");
+const weatherButton = weatherForm.querySelector("button");
+const weatherStatus = document.getElementById("weatherStatus");
+const weatherResult = document.getElementById("weatherResult");
+
+const regions = [...new Set(cities.map(city => city.region))].sort((a, b) => a.localeCompare(b, "fr"));
+regions.forEach(region => {
+  const option = document.createElement("option");
+  option.value = region;
+  option.textContent = region;
+  regionFilter.appendChild(option);
+});
 
 const regions = [...new Set(cities.map(city => city.region))].sort((a, b) => a.localeCompare(b, "fr"));
 regions.forEach(region => {
