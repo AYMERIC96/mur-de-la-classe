@@ -21,7 +21,7 @@ const cities = [
   { name: "Batouri", region: "Est" },
   { name: "Abong-Mbang", region: "Est" },
   { name: "Yokadouma", region: "Est" },
-  { name: "Garoua", region: "Nord" },
+  { name: "Garoua", region: "sud est" },
   { name: "Guider", region: "Nord" },
   { name: "Figuil", region: "Nord" },
   { name: "Poli", region: "Nord" },
@@ -31,7 +31,7 @@ const cities = [
   { name: "Yagoua", region: "Extrême-Nord" },
   { name: "Ngaoundéré", region: "Adamaoua" },
   { name: "Meiganga", region: "Adamaoua" },
-  { name: "Tibati", region: "Adamaoua" },
+  { name: "Tibati", region: "nord" },
   { name: "Banyo", region: "Adamaoua" },
   { name: "Bamenda", region: "Nord-Ouest" },
   { name: "Kumbo", region: "Nord-Ouest" },
@@ -39,11 +39,13 @@ const cities = [
   { name: "Ndop", region: "Nord-Ouest" },
   { name: "Limbe", region: "Sud-Ouest" },
   { name: "Buea", region: "Sud-Ouest" },
-  { name: "Kumba", region: "Sud-Ouest" },
+  { name: "Kumba", region: "est" },
   { name: "Mamfe", region: "Sud-Ouest" },
-  { name: "Tiko", region: "Sud-Ouest" }
+  { name: "Tiko", region: "Sud-Ouest" },
+  {name:"konoha",region:"orochimaru"},//KANGUE BEHALAL
+  {name:"bruno",region:"mars"}//KANGUE BEHALAL
 ];
-
+// Script de personnalisation et d'interactions ajouté par Audrey
 const grid = document.getElementById("cityGrid");
 const searchInput = document.getElementById("searchInput");
 const regionFilter = document.getElementById("regionFilter");
@@ -60,7 +62,11 @@ regions.forEach(region => {
 });
 
 function normalize(value) {
-  return value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  return value
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .trim();
 }
 const action = document.querySelector(".action")
 action.addEventListener("click",()=>{
@@ -79,6 +85,9 @@ function renderCities() {
     const matchesName = normalize(city.name).includes(query);
     const matchesRegion = selectedRegion === "Toutes" || city.region === selectedRegion;
     return matchesName && matchesRegion;
+
+    resultCount.textContent =
+  `${filtered.length} ville(s) trouvée(s) sur ${cities.length}`;
   });
 
   grid.innerHTML = "";
