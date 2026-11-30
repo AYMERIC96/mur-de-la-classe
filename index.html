@@ -9,10 +9,13 @@
   <script src="script.js" defer></script>
 </head>
 <body>
+  <li>Audrey : mes modifications</li>
   <header class="hero">
     <nav class="topbar">
       <a class="brand" href="#">World ! LE MONDE</a>
       <span class="topbar-note">Découvrir le monde et ses villes.</span>
+      <a class="brand" href="#">🇨🇲 CAMEROUN/CAMEROON</a>
+      <span class="topbar-note">Découvrir le pays</span>
     </nav>
     <div class="hero-content">
       <p class="eyebrow">Terre d'Afrique centrale</p>
@@ -32,6 +35,13 @@
       </div>
       <p class="section-copy">Recherchez une ville ou filtrez la liste selon son pays.</p>
     </section>
+
+    <div class="results-line">
+  <p id="resultCount"></p>
+  <button id="resetButton" class="reset-button" type="button">
+    Réinitialiser
+  </button>
+</div>
 
     <section id="weather" class="weather-panel" aria-labelledby="weatherTitle">
       <div class="weather-heading">
@@ -68,19 +78,13 @@
       </article>
     </section>
 
-    <section id="explorer" aria-label="Explorer les villes du Cameroun">
-      <section class="toolbar" aria-label="Recherche et filtres">
-        <label class="search-box">
-          <span aria-hidden="true">⌕</span>
-          <input id="searchInput" type="search" placeholder="Rechercher une ville..." autocomplete="off">
-        </label>
-        <label class="filter-wrap">
-          <span class="sr-only">Filtrer par région</span>
-          <select id="regionFilter">
-            <option value="Toutes">Toutes les régions</option>
-          </select>
-        </label>
-      </section>
+   
+<section id="explorer" aria-label="Explorer les villes du Cameroun">
+  <section class="toolbar" aria-label="Recherche et filtres">
+    <label class="search-box">
+      <span aria-hidden="true">⌕</span>
+      <input id="searchInput" type="search" placeholder="Rechercher une ville..." autocomplete="off">
+    </label>
 
     <section id="cityGrid" class="city-grid" aria-label="Liste des villes du Cameroun"></section>
     <p id="emptyState" class="empty-state" hidden>Aucune ville ne correspond à votre recherche.</p>
@@ -96,10 +100,6 @@
     </section>
   </main>
 
-  <footer>
-    <p>🇨🇲 Fait avec ardeur et passion pour le Cameroun.</p> <!-- Toutou Caleb-->
-    <span>Une sélection de villes et localités — liste non exhaustive.</span>
-  </footer>
-  <li>Caleb:Équipe Kurain</li>
+ 
 </body>
 </html>
