@@ -6,8 +6,8 @@
   --yellow: #f4c542;
   --red: #c83b3b;
   --ink: #17251f;
-  --muted: #718078;
-  --paper: #f6f8f5;
+  --muted: #1b2b22;
+  --paper: #d9e4d3;
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }

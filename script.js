@@ -43,8 +43,8 @@ const cities = [
   { name: "Buea", region: "Sud-Ouest" },
   { name: "Kumba", region: "est" },
   { name: "Mamfe", region: "Sud-Ouest" },
-  { name: "tika", region: "Sud-Ouest" },
-  { name: "bamenda", region: "peace maker" }
+  { name: "Tiko", region: "Sud-Ouest" },
+  { name: "Makari", region: "Extrême-Nord" }
 ];
 // Script de personnalisation et d'interactions ajouté par Audrey
 const grid = document.getElementById("cityGrid");
@@ -145,22 +145,16 @@ themeToggle.addEventListener("click", () => {
   themeToggle.textContent = isDark ? "☀️ Mode clair" : "🌙 Mode sombre";
 });
 
-// 2. Bouton "retour en haut" : visible après 300 px de défilement
-const backToTop = document.getElementById("backToTop");
+renderCities();
 
-window.addEventListener("scroll", () => {
-  backToTop.hidden = window.scrollY < 300;
-});
+// ajout de Goni Abakar
+const burgerBtn = document.getElementById('burgerBtn');
+const navLinks =  document.getElementById('navLinks');
 
-backToTop.addEventListener("click", () => {
-  window.scrollTo({ top: 0, behavior: "smooth" });
-});
+if (burgerMenu && navLinks){
+  burgerBtn.addEventListener('click', ()=> {
+    navLinks.classList.toggle('active');
+  });
 
-// 3. Appuyer sur "/" place le curseur dans la barre de recherche
-document.addEventListener("keydown", (e) => {
-  const searchInput = document.getElementById("searchInput");
-  if (e.key === "/" && document.activeElement !== searchInput) {
-    e.preventDefault();
-    searchInput.focus();
-  }
-});
+
+}

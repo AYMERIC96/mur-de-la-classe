@@ -16,8 +16,32 @@
 
   <header class="hero">
     <nav class="topbar">
-      <a class="brand" href="#">🇨🇲 CAMEROON</a>
-      <span class="topbar-note">Discover the country</span>
+      <a class="brand" href="#">🇨🇲 CAMEROUN</a>
+      <span class="topbar-note">Découvrir le pays</span>
+
+    <!-- modification de Goni abakar -->
+      <!-- bouton burger-menu mobile -->
+        <button id="burgerBtn" aria-label="Menu">☰</button>
+        <div id="navLinks" class="menu">
+          <a href="#explorer">Explorer</a>
+        </div>
+
+        <style>
+          /* Cacher le bouton burger sur PC et l'afficher sur mobile */
+          #burgerBtn { display: none; background: none; border: none; font-size: 1.5rem; cursor: pointer; color: inherit; }
+          
+          @media (max-width: 768px) {
+            #burgerBtn { display: block; }
+            #navLinks { display: none; flex-direction: column; position: absolute; top: 100%; left: 0; right: 0; background: rgba(0, 0, 0, 0.9); padding: 1rem; }
+            #navLinks.show { display: flex; }
+            .topbar { position: relative; }
+          }
+        </style>
+
+    <!-- fin de modification -->
+
+      <a class="brand" href="#">World ! LE MONDE</a>
+      <span class="topbar-note">Découvrir le monde et ses villes.</span>
     </nav>
     <<li>Yves : j'ai eu a modifier le CSS, ajouter des villes avec les regions associees et aussi modifier un peu le fichier HTML</li>
     <div class="hero-content">
@@ -73,7 +97,7 @@
   <footer>
     <p>🇨🇲 Fait avec passion pour le Cameroun.</p>
     <span>Une sélection de villes et localités — liste non exhaustive.</span>
-    <span>hello word</span>
+    <li>Goni :un passionné de technologie victime de son perfectionnisme</li>
   </footer>
   <li>Caleb:Équipe Kurain</li>
  
