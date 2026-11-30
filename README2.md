@@ -32,7 +32,7 @@ git config --global user.email "email-de-ton-compte-github@exemple.com"
 
 1. Va sur https://github.com et connecte-toi.
 2. Clique sur **+** (en haut à droite), puis **New repository**.
-3. **Repository name** : `mur-de-la-classe`
+3. **Repository name** : ``
 4. Visibilité : **Public**
 5. **Important : ne coche RIEN** (ni README, ni .gitignore, ni licence).
 6. Clique sur **Create repository**.
@@ -133,7 +133,7 @@ git push -u origin main
 
 *Explication :*
 - `git push` envoie ton projet vers GitHub.
-- `origin` = ton dépôt.
+- `origin` = ton dépôt .
 - `main` = la branche envoyée.
 - `-u` mémorise ce choix : ensuite, un simple `git push` suffira.
 
@@ -177,10 +177,11 @@ git push origin main
 | Récupérer les nouveautés du prof | `git pull upstream main` |
 
 ---
+je suis fiere de moi
 
 ## Erreurs fréquentes
 
-| Message | Cause | Solution |
+| Messages | Causes| Solutions |
 |---|---|---|
 | `remote origin already exists` | Étape 4 oubliée | Faire `git remote rename origin upstream`, puis `git remote add origin ...` |
 | `Repository not found` | Pseudo mal écrit ou dépôt non créé | Vérifier l'URL avec `git remote -v` |
@@ -195,4 +196,4 @@ j'ai reussi enfin!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
 ## Bon à savoir
 
-Ce dépôt est une **copie indépendante**, pas un fork. Tu peux y travailler librement, mais tu ne pourras pas ouvrir de Pull Request vers le dépôt du prof depuis cette copie. Pour proposer une modification au prof, il faudra passer par un **Fork** (étape suivante du cours).
+Ce dépôt est une **copie indépendante**, pas un fork. Tu peux y travailler librement, mais tu ne pourras pas ouvrir de Pull Request vers le dépôt du prof depuis cette copie. Pour proposer une modification au prof, il faudra passer par un **Fork** (étape suivante du cours de conception logicielle).
