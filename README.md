@@ -134,20 +134,4 @@ la réutilisation et la modification du code.
 
 ------------------------------------------------------------------------
 Projet reçu et Modifié par l'équipe Kurain, ajout de villes et changement de couleurs // Modifier par Toutou Caleb
-
-
-## Fonctionnalités
-
-- Exploration des villes du Cameroun.
-- Recherche par nom de ville ou région.
-- Filtrage par région administrative.
-- Affichage dynamique du nombre de résultats.
-- Consultation des conditions météorologiques.
-- Interface responsive adaptée aux appareils mobiles.
-
-## Technologies utilisées
-
-- HTML5
-- CSS3
-- JavaScript
-- API Open-Meteo pour les données météorologiques
+projet recu et modifie:ajout des villes konoha, bruno et region mars, orochimaru et modif de la couleur h1 span en green-dark//KANGUE BEHALAL

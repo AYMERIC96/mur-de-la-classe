@@ -34,11 +34,9 @@ const cities = [
   { name: "Buea", region: "Sud-Ouest" },
   { name: "Kumba", region: "Sud-Ouest" },
   { name: "Mamfe", region: "Sud-Ouest" },
-  { name: "Edea", region: "Littoral" },
-  { name: "Kribi", region: "Sud" },
-  { name: "Dschang", region: "Ouest" },
-  { name: "Ngaoundere", region: "Adamaoua" },
-  { name: "Tiko", region: "Sud-Ouest" }
+  { name: "Tiko", region: "Sud-Ouest" },
+  {name:"konoha",region:"orochimaru"},//KANGUE BEHALAL
+  {name:"bruno",region:"mars"}//KANGUE BEHALAL
 ];
 // Script de personnalisation et d'interactions ajouté par Audrey
 const grid = document.getElementById("cityGrid");
