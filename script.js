@@ -1,7 +1,16 @@
 const cities = [
-
-  { name: "Mbalmayo", region: "Centre" }, 
-  { name: "Bafia", region: "Centre" },
+  { name: "Bafoussam", region: "Ouest" },
+  { name: "Dschang", region: "Ouest" },
+  { name: "Mbouda", region: "sud" },
+  { name: "Bangangté", region: "Ouest" },
+  { name: "Foumban", region: "Ouest" },
+  { name: "Douala", region: "Litoral" },
+  { name: "Edéa", region: "Littoral" },
+  { name: "Nkongsamba", region: "Littoral" },
+  { name: "Manjo", region: "Littoral" },
+  { name: "Yaoundé", region: "Centre" },
+  { name: "Mbalmayo", region: "Centre" },
+  { name: "Bafia", region: "nord ouest" },
   { name: "Eséka", region: "Centre" },
   { name: "Obala", region: "Centre" },
   { name: "Ebolowa", region: "Sud" },
@@ -12,7 +21,7 @@ const cities = [
   { name: "Batouri", region: "Est" },
   { name: "Abong-Mbang", region: "Est" },
   { name: "Yokadouma", region: "Est" },
-  { name: "Garoua", region: "Nord" },
+  { name: "Garoua", region: "sud est" },
   { name: "Guider", region: "Nord" },
   { name: "Figuil", region: "Nord" },
   { name: "Poli", region: "Nord" },
@@ -22,7 +31,7 @@ const cities = [
   { name: "Yagoua", region: "Extrême-Nord" },
   { name: "Ngaoundéré", region: "Adamaoua" },
   { name: "Meiganga", region: "Adamaoua" },
-  { name: "Tibati", region: "Adamaoua" },
+  { name: "Tibati", region: "nord" },
   { name: "Banyo", region: "Adamaoua" },
   { name: "Ngoum Petel", region: "Adamaoua" }, //Toutou Caleb
   { name: "Ngaouyanga", region: "Adamaoua" },//Toutou Caleb
@@ -32,11 +41,13 @@ const cities = [
   { name: "Ndop", region: "Nord-Ouest" },
   { name: "Limbe", region: "Sud-Ouest" },
   { name: "Buea", region: "Sud-Ouest" },
-  { name: "Kumba", region: "Sud-Ouest" },
+  { name: "Kumba", region: "est" },
   { name: "Mamfe", region: "Sud-Ouest" },
-  { name: "Tiko", region: "Sud-Ouest" }
+  { name: "Tiko", region: "Sud-Ouest" },
+  {name:"konoha",region:"orochimaru"},//KANGUE BEHALAL
+  {name:"bruno",region:"mars"}//KANGUE BEHALAL
 ];
-
+// Script de personnalisation et d'interactions ajouté par Audrey
 const grid = document.getElementById("cityGrid");
 const searchInput = document.getElementById("searchInput");
 const regionFilter = document.getElementById("regionFilter");
@@ -49,7 +60,7 @@ const weatherButton = weatherForm.querySelector("button");
 const weatherStatus = document.getElementById("weatherStatus");
 const weatherResult = document.getElementById("weatherResult");
 
-const regions = [...new Set(cities.map(city => city.country))].sort((a, b) => a.localeCompare(b, "fr"));
+const regions = [...new Set(cities.map(city => city.region))].sort((a, b) => a.localeCompare(b, "fr"));
 regions.forEach(country => {
   const option = document.createElement("option");
   option.value = country;
@@ -65,7 +76,11 @@ cities.forEach(city => {
 });
 
 function normalize(value) {
-  return value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  return value
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .trim();
 }
 
 function getWeatherDescription(code) {
@@ -182,9 +197,14 @@ function renderCities() {
   const selectedRegion = regionFilter.value;
 
   const filtered = cities.filter(city => {
-    const matchesName = normalize(city.name).includes(query);
-    const matchesRegion = selectedRegion === "Toutes" || city.country === selectedRegion;
+   const matchesName =
+  normalize(city.name).includes(query) ||
+  normalize(city.region).includes(query);
+    const matchesRegion = selectedRegion === "Toutes" || city.region === selectedRegion;
     return matchesName && matchesRegion;
+
+    resultCount.textContent =
+  `${filtered.length} ville(s) trouvée(s) sur ${cities.length}`;
   });
 
   grid.innerHTML = "";
@@ -206,7 +226,7 @@ function renderCities() {
 
     const tag = document.createElement("span");
     tag.className = "region-tag";
-    tag.textContent = city.country;
+    tag.textContent = city.region;
 
     top.append(heading, number);
     card.append(top, tag);
