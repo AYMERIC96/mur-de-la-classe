@@ -40,7 +40,7 @@ const cities = [
   { name: "Ngaoundere", region: "Adamaoua" },
   { name: "Tiko", region: "Sud-Ouest" }
 ];
-
+// Script de personnalisation et d'interactions ajouté par Audrey
 const grid = document.getElementById("cityGrid");
 const searchInput = document.getElementById("searchInput");
 const regionFilter = document.getElementById("regionFilter");
@@ -52,7 +52,7 @@ const weatherCitySelect = document.getElementById("weatherCity");
 const weatherButton = weatherForm.querySelector("button");
 const weatherStatus = document.getElementById("weatherStatus");
 const weatherResult = document.getElementById("weatherResult");
-
+// Script de personnalisation et d'interactions ajouté par Audrey
 const regions = [...new Set(cities.map(city => city.country))].sort((a, b) => a.localeCompare(b, "fr"));
 regions.forEach(country => {
   const option = document.createElement("option");
