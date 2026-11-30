@@ -221,3 +221,10 @@ Dans cette contribution, j'ai effectué les modifications suivantes :
 Ces modifications ont pour objectif de compléter et d'améliorer le projet existant.
 
 Merci pour votre attention.
+
+## Contribution de Benga Patricia
+
+- Ajout du mode sombre (mémorisé avec localStorage)
+- Ajout d'un bouton « retour en haut »
+- Raccourci clavier « / » pour accéder à la recherche
+- Effet au survol des cartes de villes

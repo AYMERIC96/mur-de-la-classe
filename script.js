@@ -129,3 +129,37 @@ resetButton.addEventListener("click", () => {
 });
 
 renderCities();
+
+// 1. Mode sombre mémorisé
+const themeToggle = document.getElementById("themeToggle");
+
+if (localStorage.getItem("theme") === "dark") {
+  document.body.classList.add("dark");
+  themeToggle.textContent = "☀️ Mode clair";
+}
+
+themeToggle.addEventListener("click", () => {
+  const isDark = document.body.classList.toggle("dark");
+  localStorage.setItem("theme", isDark ? "dark" : "light");
+  themeToggle.textContent = isDark ? "☀️ Mode clair" : "🌙 Mode sombre";
+});
+
+// 2. Bouton "retour en haut" : visible après 300 px de défilement
+const backToTop = document.getElementById("backToTop");
+
+window.addEventListener("scroll", () => {
+  backToTop.hidden = window.scrollY < 300;
+});
+
+backToTop.addEventListener("click", () => {
+  window.scrollTo({ top: 0, behavior: "smooth" });
+});
+
+// 3. Appuyer sur "/" place le curseur dans la barre de recherche
+document.addEventListener("keydown", (e) => {
+  const searchInput = document.getElementById("searchInput");
+  if (e.key === "/" && document.activeElement !== searchInput) {
+    e.preventDefault();
+    searchInput.focus();
+  }
+});

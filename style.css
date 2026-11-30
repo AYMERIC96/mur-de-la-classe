@@ -6,7 +6,7 @@
   --yellow: #f44242;
   --red: #921010;
   --ink: #17251f;
-  --muted: #718078;
+  --muted: #3d3e3e;
   --paper: #f6f8f5;
 }
 * { box-sizing: border-box; }
@@ -84,3 +84,33 @@ footer span { color:rgba(255,255,255,.62); font-size:.8rem; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior:auto !important; animation-duration:.01ms !important; transition-duration:.01ms !important; }
 }
+/* Mode sombre */
+body.dark {
+  background: #121212;
+  color: #f1f1f1;
+}
+
+/* Effet au survol des cartes de villes */
+#cityGrid > * {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+#cityGrid > *:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Boutons flottants */
+.theme-btn, .top-btn {
+  position: fixed;
+  right: 16px;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 999px;
+  background: #0a7a3d;
+  color: white;
+  cursor: pointer;
+}
+.theme-btn { bottom: 16px; }
+.top-btn { bottom: 64px; }
+
+html { scroll-behavior: smooth; }
