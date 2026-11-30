@@ -195,36 +195,3 @@ git push origin main
 ## Bon à savoir
 
 Ce dépôt est une **copie indépendante**, pas un fork. Tu peux y travailler librement, mais tu ne pourras pas ouvrir de Pull Request vers le dépôt du prof depuis cette copie. Pour proposer une modification au prof, il faudra passer par un **Fork** (étape suivante du cours).
-KOUYATE BOURAMA BALLA PIERRE CLAVERS 23G00591 (chef)
-KOOH DIMALA FRIDA MIRANDA
-KAMDOUM KAMDEM WENDY
-
-**Titre :** Ajout du fichier CSS et modification du script JavaScript
-
-**Description :**
-
-Bonjour, mon nom est VICTOR MAMBO 
-
-Dans cette contribution, j'ai effectué les modifications suivantes :
-
-- Ajout d'un fichier `style.css`.
-- Modification du fichier `script.js`.
-- Modification du fichier `index.html`.
-
-## Contribution de Ybauddavy
-
-- Correction de la logique de filtrage des régions.
-- Amélioration de la recherche des villes.
-- Ajout du compteur de résultats.
-- Amélioration de l'expérience utilisateur.
-
-Ces modifications ont pour objectif de compléter et d'améliorer le projet existant.
-
-Merci pour votre attention.
-
-## Contribution de Benga Patricia
-
-- Ajout du mode sombre (mémorisé avec localStorage)
-- Ajout d'un bouton « retour en haut »
-- Raccourci clavier « / » pour accéder à la recherche
-- Effet au survol des cartes de villes
