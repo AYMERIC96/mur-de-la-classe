@@ -48,7 +48,11 @@ const cities = [
   { name: "Kumba", region: "est" },
   { name: "Mamfe", region: "Sud-Ouest" },
   { name: "Tiko", region: "Sud-Ouest" },
-  { name: "Makari", region: "Extrême-Nord" }
+  { name: "Makari", region: "Extrême-Nord" }, 
+  { name: "Mora", region: "Extrême-Nord" },
+  { name: "Mbanga", region: "Littoral" },
+  { name: "Kaélé", region: "Extrême-Nord" }
+
 ];
 // Script de personnalisation et d'interactions ajouté par Audrey
 const grid = document.getElementById("cityGrid");

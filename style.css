@@ -127,3 +127,42 @@ footer span { color:rgba(255,255,255,.62); font-size:.8rem; }
 .weather-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 12px; }
 .weather-stats dd { margin: 4px 0; font-weight: 700; }
 .topbar-note { color: #fff; }
+
+
+/* ---- Amélioration responsive et interactions par Micson ---- */
+.class-wall li {
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.class-wall li:hover {
+  transform: translateX(6px);
+  background: rgba(255, 255, 255, 0.14);
+}
+
+@media (max-width: 560px) {
+  .weather-panel {
+    padding: 20px 16px;
+  }
+
+  .weather-controls {
+    flex-direction: column;
+  }
+
+  .weather-controls select,
+  .weather-button {
+    width: 100%;
+  }
+
+  .weather-result-heading {
+    flex-wrap: wrap;
+  }
+
+  .weather-temperature {
+    width: 100%;
+    margin-left: 0 !important;
+  }
+
+  .weather-stats {
+    grid-template-columns: 1fr;
+  }
+}
