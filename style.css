@@ -1,34 +1,30 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
 
 :root {
-  --green: #577166;
+  --green: #08107a;
   --green-dark: #064b34;
-  --yellow: #f4c542;
-  --red: #c83b3b;
+  --yellow: #f44242;
+  --red: #921010;
   --ink: #17251f;
   --muted: #718078;
   --paper: #f6f8f5;
 }
-* {
-   box-sizing: border-box; 
-}
+* { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body { margin: 0; background: var(--paper); color: var(--ink); font-family: 'DM Sans', sans-serif; }
 .hero {
   min-height: 440px; position: relative; overflow: hidden; color: white;
-  background: linear-gradient(120deg, rgba(102, 140, 128, 0.97), rgba(7,119,72,.88)),
-              radial-gradient(circle at 80% 20%, #655e49, transparent 35%);
+  background: linear-gradient(120deg, rgba(4,48,34,.97), rgba(7,119,72,.88)),
+              radial-gradient(circle at 80% 20%, #f4c542, transparent 35%);
   padding: 24px max(6vw, 24px) 76px;
 }
-/* city-card avec les couleurs du cameroun */
-.city-card:hover { background: linear-gradient(120deg, var(--green), var(--green-dark)); color: white; }
 .topbar { display:flex; justify-content:space-between; align-items:center; max-width:1180px; margin:auto; }
 .brand { color:white; text-decoration:none; font-weight:700; letter-spacing:2px; }
 .topbar-note { color:rgba(255,255,255,.72); font-size:.9rem; }
 .hero-content { max-width:1180px; margin:78px auto 0; position:relative; z-index:2; }
 .eyebrow { text-transform:uppercase; letter-spacing:3px; font-size:.72rem; font-weight:700; color:var(--yellow); }
 h1 { font-family:'Playfair Display',serif; font-size:clamp(3rem,7vw,5.7rem); line-height:1.04; max-width:760px; margin:15px 0; }
-h1 span { color:var(--green-dark)/*KANGUE BEHALAL*/; }
+h1 span { color:var(--yellow); }
 .intro { color:rgba(255,255,255,.82); font-size:1.08rem; max-width:540px; line-height:1.7; }
 .discover { display:inline-flex; gap:20px; align-items:center; margin-top:20px; padding:13px 19px; border-radius:40px; background:var(--yellow); color:#253326; text-decoration:none; font-weight:700; transition:transform .2s; }
 .discover:hover { transform:translateY(-3px); }
@@ -87,43 +83,4 @@ footer span { color:rgba(255,255,255,.62); font-size:.8rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior:auto !important; animation-duration:.01ms !important; transition-duration:.01ms !important; }
-}
-
-.explorer-intro {
-  margin: 35px 0 22px;
-}
-
-.explorer-intro h2 {
-  color: var(--green);
-}
-
-.explorer-intro p {
-  color: var(--muted);
-  line-height: 1.6;
-}
-
-.search-box:focus-within,
-.filter-wrap:focus-within {
-  border-color: var(--green);
-  box-shadow: 0 0 0 3px rgba(8, 122, 75, .12);
-}
-
-.reset-button {
-  padding: 9px 14px;
-  border-radius: 8px;
-  transition: background .2s, color .2s;
-}
-
-.reset-button:hover {
-  background: var(--green);
-  color: white;
-}
-
-.city-card {
-  cursor: default;
-}
-
-.city-card:focus-within {
-  outline: 2px solid var(--green);
-  outline-offset: 3px;
 }
