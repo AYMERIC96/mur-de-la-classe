@@ -1,7 +1,7 @@
 # mur-de-la-classe
 Apprentisage Pour le Niv 4 à ENSPD 
 # 🇨🇲 Villes du Cameroun
-
+decouvrir
 Une page web interactive qui permet de découvrir une sélection de villes
 et localités du Cameroun, organisées par région.
 
@@ -11,7 +11,7 @@ Le projet propose une interface simple, moderne et responsive pour
 parcourir les villes camerounaises. Les utilisateurs peuvent rechercher
 une ville par son nom ou filtrer les résultats selon l'une des dix
 régions du pays.
-
+---------------------
 ## Fonctionnalités
 
 -   Affichage d'une sélection de villes et localités du Cameroun.
@@ -136,3 +136,18 @@ la réutilisation et la modification du code.
 Projet reçu et Modifié par l'équipe Kurain, ajout de villes et changement de couleurs // Modifier par Toutou Caleb
 
 
+## Fonctionnalités
+
+- Exploration des villes du Cameroun.
+- Recherche par nom de ville ou région.
+- Filtrage par région administrative.
+- Affichage dynamique du nombre de résultats.
+- Consultation des conditions météorologiques.
+- Interface responsive adaptée aux appareils mobiles.
+
+## Technologies utilisées
+
+- HTML5
+- CSS3
+- JavaScript
+- API Open-Meteo pour les données météorologiques

@@ -6,7 +6,7 @@ Objectif : récupérer le projet du prof sur ton ordinateur, puis l'envoyer dans
 > Le projet du prof : `https://github.com/AYMERIC96/mur-de-la-classe`
 
 ---
-
+-----------------
 ## Avant de commencer
 
 Il te faut :
@@ -92,14 +92,14 @@ git remote -v
 Tu vois maintenant `upstream` vers `AYMERIC96`.
 
 ---
-
+--------------------
 ## Étape 5 : Ajouter TON dépôt comme `origin`
 
 ```bash
 git remote add origin https://github.com/PSEUDO/mur-de-la-classe.git
 git remote -v
 ```
-
+----------------------
 *Explication :* tu as maintenant deux adresses :
 
 | Nom | Pointe vers | Rôle |
@@ -208,6 +208,14 @@ Dans cette contribution, j'ai effectué les modifications suivantes :
 - Modification du fichier `script.js`.
 - Modification du fichier `index.html`.
 
+## Contribution de Ybauddavy
+
+- Correction de la logique de filtrage des régions.
+- Amélioration de la recherche des villes.
+- Ajout du compteur de résultats.
+- Amélioration de l'expérience utilisateur.
+
 Ces modifications ont pour objectif de compléter et d'améliorer le projet existant.
 
 Merci pour votre attention.
+
