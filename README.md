@@ -146,6 +146,12 @@ Développé avec ❤️ pour mettre en valeur les villes du Cameroun. 🇨🇲
 
 
 
+NKOT LIBOUGA MICSON GIREL
 
-modifié par CHRISTIAN LOIC NTETA 
+## Contribution de BEL EDAMBO MAC ARTHUR
 
+- Ajout de ma présentation au Mur de la classe dans `index.html`.
+- Rétablissement de `style.css` et ajout du style du Mur de la classe.
+- Ajout de Bafang et Loum à la liste des villes dans `script.js`.
+
+BEL EDAMBO MAC ARTHUR 23G00040
