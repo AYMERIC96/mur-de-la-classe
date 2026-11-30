@@ -212,6 +212,38 @@ Ces modifications ont pour objectif de compléter et d'améliorer le projet exis
 
 Merci pour votre attention.
 
-## Vérifier une contribution avant la Pull Request
+---
 
-Sur une branche de travail, utiliser `git status`, `git diff` puis `git diff --check` avant le commit. Après le push, vérifier la liste des fichiers modifiés dans GitHub et décrire les changements et les tests réellement effectués. Si une PR est fermée et qu’une nouvelle est demandée, créer une nouvelle branche depuis la version actuelle du dépôt amont, puis ouvrir une nouvelle PR vers `main`.
+## Étape suivante : proposer une modification au prof (Fork + Pull Request)
+
+*Section ajoutée par Augustin.*
+
+Une copie indépendante ne permet pas d'ouvrir une Pull Request. Pour proposer une modification au prof :
+
+1. Sur `https://github.com/AYMERIC96/mur-de-la-classe`, clique sur **Fork**, puis **Create fork**.
+2. Clone **ton fork** (ton pseudo dans l'adresse) et garde un lien vers le prof :
+   ```bash
+   git clone https://github.com/PSEUDO/mur-de-la-classe.git
+   cd mur-de-la-classe
+   git remote add upstream https://github.com/AYMERIC96/mur-de-la-classe.git
+   ```
+3. Avant chaque nouvelle contribution, récupère le travail de la classe :
+   ```bash
+   git checkout main
+   git pull upstream main
+   git push origin main
+   ```
+4. Crée une branche, modifie, puis envoie :
+   ```bash
+   git checkout -b ma-contribution
+   git add .
+   git commit -m "Message clair"
+   git push -u origin ma-contribution
+   ```
+5. Sur GitHub, clique sur **Compare & pull request** et vérifie la destination : `AYMERIC96/mur-de-la-classe`, branche `main`.
+6. **Remplis la description** : ce que tu as fait, les fichiers modifiés, les membres du groupe, et ce que tu as vérifié. Une PR sans description ne peut pas être fusionnée.
+
+| Erreur | Solution |
+|---|---|
+| `This branch has conflicts` | `git checkout main`, `git pull upstream main`, `git checkout ma-contribution`, `git merge main`, garder les deux changements, puis `git add`, `git commit`, `git push` |
+| Ta PR est fermée par le prof | Ne la rouvre pas : corrige dans une **nouvelle branche** et ouvre une **nouvelle PR** |

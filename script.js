@@ -1,11 +1,21 @@
 const cities = [
-  { name: "Douala", region: "Littoral" },
-  { name: "Yaoundé", region: "Centre" },
+  // Ouest, Littoral et Yaoundé avaient disparu de la liste : rétablis par Augustin
   { name: "Bafoussam", region: "Ouest" },
+  { name: "Dschang", region: "Ouest" },
+  { name: "Mbouda", region: "Ouest" },
   { name: "Bangangté", region: "Ouest" },
-  { name: "Édéa", region: "Littoral" },
-
-  { name: "Mbalmayo", region: "Centre" }, 
+  { name: "Foumban", region: "Ouest" },
+  { name: "Bafang", region: "Ouest" }, // Augustin
+  { name: "Foumbot", region: "Ouest" }, // Augustin
+  { name: "Douala", region: "Littoral" },
+  { name: "Edéa", region: "Littoral" },
+  { name: "Nkongsamba", region: "Littoral" },
+  { name: "Manjo", region: "Littoral" },
+  { name: "Loum", region: "Littoral" }, // Augustin
+  { name: "Yaoundé", region: "Centre" },
+  { name: "Akonolinga", region: "Centre" }, // Augustin
+  { name: "Nanga-Eboko", region: "Centre" }, // Augustin
+  { name: "Mbalmayo", region: "Centre" },
   { name: "Bafia", region: "Centre" },
   { name: "Eséka", region: "Centre" },
   { name: "Obala", region: "Centre" },
@@ -65,6 +75,7 @@ const weatherButton = weatherForm.querySelector("button");
 const weatherStatus = document.getElementById("weatherStatus");
 const weatherResult = document.getElementById("weatherResult");
 
+// Correction (Augustin) : les villes ont une propriété "region", pas "country"
 const regions = [...new Set(cities.map(city => city.region))].sort((a, b) => a.localeCompare(b, "fr"));
 regions.forEach(region => {
   const option = document.createElement("option");

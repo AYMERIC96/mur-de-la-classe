@@ -82,19 +82,24 @@
       <button id="resetButton" class="reset-button" type="button">Réinitialiser</button>
     </div>
 
-    <div class="results-line"><p id="resultCount" aria-live="polite"></p><button id="resetButton" class="reset-button" type="button">Réinitialiser</button></div>
-    <section id="cityGrid" class="city-grid" aria-label="Liste des villes du Cameroun"></section>
-    <p id="emptyState" class="empty-state" hidden>Aucune ville ne correspond à votre recherche.</p>
+      <!-- Rétabli par Augustin : script.js a besoin de #resultCount et #resetButton -->
+      <div class="results-line">
+        <p id="resultCount" aria-live="polite">Chargement des villes...</p>
+        <button id="resetButton" class="reset-button" type="button">Réinitialiser</button>
+      </div>
 
+      <section id="cityGrid" class="city-grid" aria-label="Liste des villes du Cameroun"></section>
+      <p id="emptyState" class="empty-state" hidden>Aucune ville ne correspond à votre recherche.</p>
     </section>
-    <section aria-labelledby="mur-de-la-classe">
+
+    <section class="class-wall" aria-labelledby="mur-de-la-classe">
       <h2 id="mur-de-la-classe">Mur de la classe</h2>
       <ul>
         <!-- Ajoutez votre présentation ci-dessous -->
         <li>NGOUNOU LIALE Owen Steve : étudiant en génie logiciel à l'ENSPD, passionné de développement web.</li>
         <li>Caleb:Équipe Kurain</li>
         <li>Darielle : je suis Talla Darielle et j'aime la tech</li>
-        <li>BEL EDAMBO MAC ARTHUR : étudiant en Niveau 4 à l'ENSPD (23G00040), passionné d'informatique et heureux de découvrir les villes du Cameroun.</li>
+        <li>Augustin : étudiant en Niveau 4 à l'ENSPD, passionné d'informatique et heureux de découvrir les villes du Cameroun !</li>
       </ul>
     </section>
   </main>

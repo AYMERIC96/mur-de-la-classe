@@ -142,20 +142,22 @@ KOOH DIMALA FRIDA MIRANDA
 KAMDOUM KAMDEM WENDY
 Projet reçu et Modifié par l'équipe Kurain, ajout de villes et changement de couleurs // Modifier par Toutou Caleb
 
-Développé avec ❤️ pour mettre en valeur les villes du Cameroun. 🇨🇲
+## Corrections apportées par Augustin
 
+Après plusieurs fusions, le site ne fonctionnait plus. Voici ce qui a été réparé :
 
+| Problème | Fichier | Correction |
+|---|---|---|
+| Aucune ville ne s'affichait (erreur `Cannot read properties of null`) | `index.html` | Rétablissement de `#resultCount` et du bouton `#resetButton` attendus par le script |
+| Le bouton « Consulter la météo » ne réagissait pas (le script s'arrêtait avant) | `index.html` | Même correction : le script va maintenant jusqu'au bout |
+| Le filtre de régions était vide et les étiquettes de région aussi | `script.js` | Les villes utilisent `region`, pas `country` |
+| Les régions Ouest et Littoral, et Yaoundé, avaient disparu | `script.js` | Villes rétablies + 5 nouvelles (Bafang, Foumbot, Loum, Akonolinga, Nanga-Eboko) |
+| Le panneau météo et le Mur de la classe n'avaient aucun style | `style.css` | Ajout de leurs styles |
+| Le texte du haut de page était noir sur fond vert (illisible) | `style.css` | Texte passé en blanc |
+| La section `#explorer` n'était pas fermée | `index.html` | Ajout de la balise `</section>` |
 
-NKOT LIBOUGA MICSON GIREL
+Pour tester : ouvrir `index.html` avec Live Server, filtrer par « Ouest », puis consulter la météo de Douala.
 
-## Contribution de BEL EDAMBO MAC ARTHUR
-
-- Ajout de ma présentation au Mur de la classe dans `index.html`.
-- Rétablissement de `style.css` et ajout du style du Mur de la classe.
-- Ajout de Bafang et Loum à la liste des villes dans `script.js`.
-
-
-## Vérifications fonctionnelles proposées
 
 - Rechercher `Edea` : la recherche doit retrouver Édéa malgré les accents.
 - Sélectionner Littoral ou Ouest : seules les villes de la région doivent apparaître.
