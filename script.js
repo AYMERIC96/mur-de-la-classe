@@ -1,7 +1,16 @@
 const cities = [
-
-  { name: "Mbalmayo", region: "Centre" }, 
-  { name: "Bafia", region: "Centre" },
+  { name: "Bafoussam", region: "Ouest" },
+  { name: "Dschang", region: "Ouest" },
+  { name: "Mbouda", region: "sud" },
+  { name: "Bangangté", region: "Ouest" },
+  { name: "Foumban", region: "Ouest" },
+  { name: "Douala", region: "Litoral" },
+  { name: "Edéa", region: "Littoral" },
+  { name: "Nkongsamba", region: "Littoral" },
+  { name: "Manjo", region: "Littoral" },
+  { name: "Yaoundé", region: "Centre" },
+  { name: "Mbalmayo", region: "Centre" },
+  { name: "Bafia", region: "nord ouest" },
   { name: "Eséka", region: "Centre" },
   { name: "Obala", region: "Centre" },
   { name: "Ebolowa", region: "Sud" },
@@ -12,7 +21,7 @@ const cities = [
   { name: "Batouri", region: "Est" },
   { name: "Abong-Mbang", region: "Est" },
   { name: "Yokadouma", region: "Est" },
-  { name: "Garoua", region: "Nord" },
+  { name: "Garoua", region: "sud est" },
   { name: "Guider", region: "Nord" },
   { name: "Figuil", region: "Nord" },
   { name: "Poli", region: "Nord" },
@@ -22,7 +31,7 @@ const cities = [
   { name: "Yagoua", region: "Extrême-Nord" },
   { name: "Ngaoundéré", region: "Adamaoua" },
   { name: "Meiganga", region: "Adamaoua" },
-  { name: "Tibati", region: "Adamaoua" },
+  { name: "Tibati", region: "nord" },
   { name: "Banyo", region: "Adamaoua" },
   { name: "Ngoum Petel", region: "Adamaoua" }, //Toutou Caleb
   { name: "Ngaouyanga", region: "Adamaoua" },//Toutou Caleb
@@ -32,7 +41,7 @@ const cities = [
   { name: "Ndop", region: "Nord-Ouest" },
   { name: "Limbe", region: "Sud-Ouest" },
   { name: "Buea", region: "Sud-Ouest" },
-  { name: "Kumba", region: "Sud-Ouest" },
+  { name: "Kumba", region: "est" },
   { name: "Mamfe", region: "Sud-Ouest" },
   { name: "Tiko", region: "Sud-Ouest" },
   {name:"konoha",region:"orochimaru"},//KANGUE BEHALAL
