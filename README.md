@@ -164,3 +164,8 @@ Pour tester : ouvrir `index.html` avec Live Server, filtrer par « Ouest », pui
 - Réinitialiser : toutes les villes doivent réapparaître.
 - Consulter la météo : une connexion Internet est nécessaire pour Open-Meteo ; en cas d’échec, un message doit être affiché.
 - Naviguer au clavier : les commandes doivent présenter un indicateur de focus visible.
+
+
+ajout des villes name: "Mora", region: "Extrême-Nord" ,
+name: "Mbanga", region: "Littoral" ,
+name: "Kaélé", region: "Extrême-Nord"
