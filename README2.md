@@ -6,7 +6,7 @@ Objectif : récupérer le projet du prof sur ton ordinateur, puis l'envoyer dans
 > Le projet du prof : `https://github.com/AYMERIC96/mur-de-la-classe`
 
 ---
-
+-----------------
 ## Avant de commencer
 
 Il te faut :
@@ -92,14 +92,14 @@ git remote -v
 Tu vois maintenant `upstream` vers `AYMERIC96`.
 
 ---
-
+--------------------
 ## Étape 5 : Ajouter TON dépôt comme `origin`
 
 ```bash
 git remote add origin https://github.com/PSEUDO/mur-de-la-classe.git
 git remote -v
 ```
-
+----------------------
 *Explication :* tu as maintenant deux adresses :
 
 | Nom | Pointe vers | Rôle |
@@ -154,7 +154,7 @@ Le projet est maintenant **dans ton compte**.
 ## Étape 9 : Récupérer les mises à jour du prof (plus tard)
 
 ```bash
-git pull upstream main
+
 git push origin main
 ```
 

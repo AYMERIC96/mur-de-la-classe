@@ -1,7 +1,7 @@
 # mur-de-la-classe
 Apprentisage Pour le Niv 4 à ENSPD 
 # 🇨🇲 Villes du Cameroun
-
+decouvrir
 Une page web interactive qui permet de découvrir une sélection de villes
 et localités du Cameroun, organisées par région.
 
@@ -11,7 +11,7 @@ Le projet propose une interface simple, moderne et responsive pour
 parcourir les villes camerounaises. Les utilisateurs peuvent rechercher
 une ville par son nom ou filtrer les résultats selon l'une des dix
 régions du pays.
-
+---------------------
 ## Fonctionnalités
 
 -   Affichage d'une sélection de villes et localités du Cameroun.
@@ -133,6 +133,13 @@ Aucune licence n'est spécifiée pour le moment. Ajoutez un fichier
 la réutilisation et la modification du code.
 
 ------------------------------------------------------------------------
+
+Développé avec ❤️ pour mettre en valeur les villes du Cameroun. 🇨🇲
+J'ai supprimer le fichier style.css 
+
+KOUYATE BOURAMA BALLA PIERRE CLAVERS 23G00591 (chef)
+KOOH DIMALA FRIDA MIRANDA
+KAMDOUM KAMDEM WENDY
 Projet reçu et Modifié par l'équipe Kurain, ajout de villes et changement de couleurs // Modifier par Toutou Caleb
 
 ## Corrections apportées par Augustin
@@ -152,3 +159,8 @@ Après plusieurs fusions, le site ne fonctionnait plus. Voici ce qui a été ré
 Pour tester : ouvrir `index.html` avec Live Server, filtrer par « Ouest », puis consulter la météo de Douala.
 
 
+- Rechercher `Edea` : la recherche doit retrouver Édéa malgré les accents.
+- Sélectionner Littoral ou Ouest : seules les villes de la région doivent apparaître.
+- Réinitialiser : toutes les villes doivent réapparaître.
+- Consulter la météo : une connexion Internet est nécessaire pour Open-Meteo ; en cas d’échec, un message doit être affiché.
+- Naviguer au clavier : les commandes doivent présenter un indicateur de focus visible.
